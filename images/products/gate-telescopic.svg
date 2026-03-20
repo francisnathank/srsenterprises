@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c0609a"/>
+      <stop offset="100%" stop-color="#c04050"/>
+    </linearGradient>
+    <linearGradient id="post" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#445566"/>
+      <stop offset="50%" stop-color="#8899aa"/>
+      <stop offset="100%" stop-color="#445566"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3a4a5a"/>
+      <stop offset="50%" stop-color="#5a6a7a"/>
+      <stop offset="100%" stop-color="#3a4a5a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Ground -->
+  <rect x="0" y="200" width="400" height="50" fill="rgba(0,0,0,0.3)"/>
+  <line x1="0" y1="200" x2="400" y2="200" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+  <!-- Floor rail track -->
+  <rect x="38" y="196" width="326" height="6" fill="#2a3a4a" rx="2"/>
+  <!-- Left fixed post -->
+  <rect x="38" y="65" width="24" height="138" fill="url(#post)" rx="3"/>
+  <rect x="41" y="67" width="5" height="134" fill="rgba(255,255,255,0.3)" rx="2"/>
+  <rect x="35" y="58" width="30" height="10" fill="#2a3a4a" rx="3"/>
+  <!-- Motor unit on post -->
+  <rect x="18" y="100" width="38" height="38" fill="#1e2e3e" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" rx="4"/>
+  <circle cx="37" cy="119" r="10" fill="#2a3a4a" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+  <circle cx="37" cy="119" r="5" fill="#334455"/>
+  <circle cx="37" cy="119" r="2" fill="rgba(255,255,255,0.3)"/>
+  <!-- Telescopic sections - 3 nested panels (fully extended to right) -->
+  <!-- Section 1 (rightmost, narrowest) -->
+  <rect x="62" y="70" width="80" height="128" fill="url(#panel)" rx="2" opacity="0.85"/>
+  <line x1="80" y1="72" x2="80" y2="196" stroke="rgba(255,255,255,0.35)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="100" y1="72" x2="100" y2="196" stroke="rgba(255,255,255,0.35)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="120" y1="72" x2="120" y2="196" stroke="rgba(255,255,255,0.35)" stroke-width="6" stroke-linecap="round"/>
+  <rect x="62" y="68" width="80" height="7" fill="#445566" rx="2"/>
+  <rect x="62" y="192" width="80" height="7" fill="#445566" rx="2"/>
+  <!-- Section 2 (middle) -->
+  <rect x="142" y="70" width="80" height="128" fill="url(#panel)" rx="2" opacity="0.75"/>
+  <line x1="158" y1="72" x2="158" y2="196" stroke="rgba(255,255,255,0.28)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="178" y1="72" x2="178" y2="196" stroke="rgba(255,255,255,0.28)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="198" y1="72" x2="198" y2="196" stroke="rgba(255,255,255,0.28)" stroke-width="6" stroke-linecap="round"/>
+  <rect x="142" y="68" width="80" height="7" fill="#445566" rx="2" opacity="0.85"/>
+  <rect x="142" y="192" width="80" height="7" fill="#445566" rx="2" opacity="0.85"/>
+  <!-- Section 3 (leftmost, widest, partially folded) -->
+  <rect x="222" y="70" width="80" height="128" fill="url(#panel)" rx="2" opacity="0.65"/>
+  <line x1="238" y1="72" x2="238" y2="196" stroke="rgba(255,255,255,0.22)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="258" y1="72" x2="258" y2="196" stroke="rgba(255,255,255,0.22)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="278" y1="72" x2="278" y2="196" stroke="rgba(255,255,255,0.22)" stroke-width="6" stroke-linecap="round"/>
+  <rect x="222" y="68" width="80" height="7" fill="#445566" rx="2" opacity="0.75"/>
+  <rect x="222" y="192" width="80" height="7" fill="#445566" rx="2" opacity="0.75"/>
+  <!-- Roller wheels at gate base -->
+  <ellipse cx="100" cy="196" rx="6" ry="4" fill="#1a2a3a" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <ellipse cx="220" cy="196" rx="6" ry="4" fill="#1a2a3a" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <!-- Right end post -->
+  <rect x="338" y="65" width="24" height="138" fill="url(#post)" rx="3"/>
+  <rect x="341" y="67" width="5" height="134" fill="rgba(255,255,255,0.3)" rx="2"/>
+  <!-- Overlap indicator arrows -->
+  <path d="M302 132 L328 132 L322 126 M328 132 L322 138" fill="none" stroke="rgba(255,255,0,0.6)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Label -->
+  <text x="200" y="240" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">TELESCOPIC SLIDING GATE</text>
+</svg>

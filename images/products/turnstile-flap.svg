@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a88cc"/>
+      <stop offset="100%" stop-color="#00a0b8"/>
+    </linearGradient>
+    <linearGradient id="housing" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#2a3a4a"/>
+      <stop offset="100%" stop-color="#445566"/>
+    </linearGradient>
+    <linearGradient id="flap" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4a6a8a"/>
+      <stop offset="50%" stop-color="#88aacc"/>
+      <stop offset="100%" stop-color="#4a6a8a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Floor -->
+  <rect x="0" y="210" width="400" height="40" fill="rgba(0,0,0,0.28)"/>
+  <line x1="0" y1="210" x2="400" y2="210" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+  <!-- Lane marking on floor -->
+  <line x1="200" y1="210" x2="200" y2="250" stroke="rgba(255,255,255,0.2)" stroke-width="1" stroke-dasharray="5,5"/>
+  <!-- Left housing unit -->
+  <rect x="100" y="120" width="85" height="93" fill="url(#housing)" rx="6"/>
+  <rect x="100" y="120" width="85" height="16" fill="#1e2e3e" rx="6"/>
+  <!-- Left flap (horizontal, extending into lane) -->
+  <rect x="185" y="138" width="70" height="8" fill="url(#flap)" rx="4"/>
+  <rect x="187" y="139" width="68" height="3" fill="rgba(255,255,255,0.3)" rx="2"/>
+  <!-- Left flap end indicator -->
+  <rect x="253" y="134" width="4" height="16" fill="rgba(255,255,0,0.7)" rx="2"/>
+  <!-- Right housing unit -->
+  <rect x="215" y="120" width="85" height="93" fill="url(#housing)" rx="6"/>
+  <rect x="215" y="120" width="85" height="16" fill="#1e2e3e" rx="6"/>
+  <!-- Right flap (horizontal, extending into lane) -->
+  <rect x="145" y="138" width="70" height="8" fill="url(#flap)" rx="4"/>
+  <rect x="145" y="139" width="68" height="3" fill="rgba(255,255,255,0.3)" rx="2"/>
+  <!-- Right flap end indicator -->
+  <rect x="143" y="134" width="4" height="16" fill="rgba(255,255,0,0.7)" rx="2"/>
+  <!-- Left card reader -->
+  <rect x="110" y="155" width="40" height="30" fill="#1a2a3a" stroke="rgba(0,180,255,0.5)" stroke-width="1.5" rx="4"/>
+  <path d="M120 172 Q124 164 128 172 Q132 180 136 172" fill="none" stroke="rgba(0,200,255,0.8)" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="128" cy="172" r="2.5" fill="rgba(0,200,255,0.9)"/>
+  <circle cx="113" cy="158" r="2.5" fill="#00ff88"/>
+  <!-- Right card reader -->
+  <rect x="250" y="155" width="40" height="30" fill="#1a2a3a" stroke="rgba(0,180,255,0.5)" stroke-width="1.5" rx="4"/>
+  <path d="M260 172 Q264 164 268 172 Q272 180 276 172" fill="none" stroke="rgba(0,200,255,0.8)" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="268" cy="172" r="2.5" fill="rgba(0,200,255,0.9)"/>
+  <circle cx="253" cy="158" r="2.5" fill="#00ff88"/>
+  <!-- Status lights on top of housings -->
+  <rect x="100" y="120" width="85" height="16" fill="#1e2e3e" rx="6"/>
+  <circle cx="130" cy="128" r="4" fill="#00ff88"/>
+  <circle cx="145" cy="128" r="4" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="160" cy="128" r="4" fill="rgba(255,255,255,0.2)"/>
+  <rect x="215" y="120" width="85" height="16" fill="#1e2e3e" rx="6"/>
+  <circle cx="240" cy="128" r="4" fill="#00ff88"/>
+  <circle cx="255" cy="128" r="4" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="270" cy="128" r="4" fill="rgba(255,255,255,0.2)"/>
+  <!-- Bottom pedestal strips -->
+  <rect x="100" y="203" width="85" height="8" fill="#1e2e3e" rx="3"/>
+  <rect x="215" y="203" width="85" height="8" fill="#1e2e3e" rx="3"/>
+  <!-- Throughput arrows -->
+  <path d="M200 160 L200 200 M192 192 L200 200 L208 192" fill="none" stroke="rgba(255,255,255,0.55)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Label -->
+  <text x="200" y="242" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">WAIST-HIGH FLAP TURNSTILE</text>
+</svg>

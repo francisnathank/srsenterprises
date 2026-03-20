@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b85020"/>
+      <stop offset="100%" stop-color="#aa7800"/>
+    </linearGradient>
+    <linearGradient id="lens" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a2a4a"/>
+      <stop offset="100%" stop-color="#0a1020"/>
+    </linearGradient>
+    <radialGradient id="lensGlass" cx="35%" cy="35%">
+      <stop offset="0%" stop-color="rgba(100,180,255,0.5)"/>
+      <stop offset="60%" stop-color="rgba(30,80,160,0.2)"/>
+      <stop offset="100%" stop-color="rgba(5,15,40,0.8)"/>
+    </radialGradient>
+    <filter id="glow">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Camera module (sensor chip side view) -->
+  <!-- PCB substrate for camera -->
+  <rect x="140" y="155" width="120" height="55" fill="#1a3a1a" rx="4" stroke="rgba(0,255,100,0.2)" stroke-width="1"/>
+  <!-- PCB traces -->
+  <line x1="148" y1="168" x2="252" y2="168" stroke="rgba(0,255,100,0.2)" stroke-width="1"/>
+  <line x1="148" y1="178" x2="252" y2="178" stroke="rgba(0,255,100,0.15)" stroke-width="1"/>
+  <!-- Contact pins bottom -->
+  <rect x="152" y="203" width="6" height="8" fill="rgba(200,170,80,0.6)" rx="1"/>
+  <rect x="162" y="203" width="6" height="8" fill="rgba(200,170,80,0.6)" rx="1"/>
+  <rect x="172" y="203" width="6" height="8" fill="rgba(200,170,80,0.6)" rx="1"/>
+  <rect x="182" y="203" width="6" height="8" fill="rgba(200,170,80,0.6)" rx="1"/>
+  <rect x="192" y="203" width="6" height="8" fill="rgba(200,170,80,0.6)" rx="1"/>
+  <rect x="202" y="203" width="6" height="8" fill="rgba(200,170,80,0.6)" rx="1"/>
+  <rect x="212" y="203" width="6" height="8" fill="rgba(200,170,80,0.6)" rx="1"/>
+  <rect x="222" y="203" width="6" height="8" fill="rgba(200,170,80,0.6)" rx="1"/>
+  <rect x="232" y="203" width="6" height="8" fill="rgba(200,170,80,0.6)" rx="1"/>
+  <!-- Image sensor chip on PCB -->
+  <rect x="165" y="162" width="70" height="44" fill="#0a1a0a" rx="3" stroke="rgba(0,255,100,0.3)" stroke-width="1"/>
+  <!-- Sensor array pixel grid representation -->
+  <rect x="175" y="169" width="50" height="32" fill="#050f05" rx="1"/>
+  <!-- Pixel grid dots -->
+  <rect x="177" y="171" width="4" height="4" fill="rgba(0,200,100,0.2)" rx="0.5"/>
+  <rect x="183" y="171" width="4" height="4" fill="rgba(0,200,100,0.3)" rx="0.5"/>
+  <rect x="189" y="171" width="4" height="4" fill="rgba(0,200,100,0.2)" rx="0.5"/>
+  <rect x="195" y="171" width="4" height="4" fill="rgba(100,200,255,0.4)" rx="0.5"/>
+  <rect x="201" y="171" width="4" height="4" fill="rgba(200,100,100,0.3)" rx="0.5"/>
+  <rect x="207" y="171" width="4" height="4" fill="rgba(0,200,100,0.2)" rx="0.5"/>
+  <rect x="213" y="171" width="4" height="4" fill="rgba(0,200,100,0.15)" rx="0.5"/>
+  <rect x="219" y="171" width="4" height="4" fill="rgba(0,200,100,0.2)" rx="0.5"/>
+  <!-- More pixel rows -->
+  <rect x="177" y="178" width="4" height="4" fill="rgba(0,200,100,0.15)"/>
+  <rect x="183" y="178" width="4" height="4" fill="rgba(100,200,255,0.3)"/>
+  <rect x="189" y="178" width="4" height="4" fill="rgba(200,100,100,0.2)"/>
+  <rect x="195" y="178" width="4" height="4" fill="rgba(0,200,100,0.3)"/>
+  <rect x="201" y="178" width="4" height="4" fill="rgba(0,200,100,0.2)"/>
+  <!-- Lens module (cross-section above sensor) -->
+  <!-- Outer lens barrel -->
+  <rect x="163" y="68" width="74" height="88" fill="#1a2a3a" rx="6" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+  <!-- Lens elements inside barrel (shown as circles in cross section) -->
+  <!-- Lens element 1 (front) -->
+  <ellipse cx="200" cy="80" rx="28" ry="6" fill="url(#lensGlass)" stroke="rgba(100,180,255,0.4)" stroke-width="1.5"/>
+  <!-- Lens element 2 -->
+  <ellipse cx="200" cy="96" rx="24" ry="5" fill="url(#lensGlass)" stroke="rgba(100,180,255,0.35)" stroke-width="1.5"/>
+  <!-- Aperture iris stop -->
+  <ellipse cx="200" cy="110" rx="16" ry="4" fill="#0a1520" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+  <ellipse cx="200" cy="110" rx="9" ry="2.5" fill="#050a10"/>
+  <!-- Lens element 3 (rear, focusing) -->
+  <ellipse cx="200" cy="126" rx="22" ry="5" fill="url(#lensGlass)" stroke="rgba(100,180,255,0.35)" stroke-width="1.5"/>
+  <!-- Lens element 4 (rear group) -->
+  <ellipse cx="200" cy="140" rx="26" ry="5" fill="url(#lensGlass)" stroke="rgba(100,180,255,0.3)" stroke-width="1.5"/>
+  <!-- Lens barrel markings -->
+  <text x="237" y="88" fill="rgba(255,255,255,0.3)" font-family="monospace" font-size="6">f/1.8</text>
+  <text x="237" y="100" fill="rgba(255,255,255,0.25)" font-family="monospace" font-size="6">8mm</text>
+  <!-- Light path lines above (entering lens) -->
+  <path d="M155 42 L200 75 L245 42" fill="none" stroke="rgba(100,200,255,0.25)" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- Refraction lines inside lens -->
+  <path d="M180 78 L200 110 L220 78" fill="none" stroke="rgba(100,200,255,0.15)" stroke-width="1"/>
+  <!-- Label -->
+  <text x="200" y="242" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">OPTICAL SENSOR &amp; LENS MODULE</text>
+</svg>

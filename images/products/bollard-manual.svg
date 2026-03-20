@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a5fc1"/>
+      <stop offset="100%" stop-color="#5c3a8a"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#607090"/>
+      <stop offset="35%" stop-color="#bdd0e8"/>
+      <stop offset="60%" stop-color="#e0ecf8"/>
+      <stop offset="100%" stop-color="#607090"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Ground surface -->
+  <rect x="0" y="205" width="400" height="45" fill="rgba(0,0,0,0.28)"/>
+  <line x1="0" y1="205" x2="400" y2="205" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+  <!-- Three removable bollards -->
+  <!-- Left bollard -->
+  <rect x="105" y="100" width="28" height="108" fill="url(#steel)" rx="3"/>
+  <rect x="105" y="115" width="28" height="8" fill="#FFD700" opacity="0.9" rx="1"/>
+  <rect x="105" y="140" width="28" height="8" fill="#FFD700" opacity="0.9" rx="1"/>
+  <rect x="105" y="165" width="28" height="8" fill="#FFD700" opacity="0.9" rx="1"/>
+  <rect x="108" y="102" width="5" height="104" fill="rgba(255,255,255,0.35)" rx="2"/>
+  <ellipse cx="119" cy="100" rx="14" ry="4" fill="#2a3a4c"/>
+  <!-- Key slot on left bollard -->
+  <rect x="113" y="190" width="12" height="15" fill="rgba(0,0,0,0.3)" rx="2" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="119" cy="196" r="3" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+  <!-- Centre bollard (main, being removed - lifted up slightly) -->
+  <rect x="186" y="75" width="28" height="130" fill="url(#steel)" rx="3" opacity="0.9"/>
+  <rect x="186" y="90" width="28" height="8" fill="#FFD700" opacity="0.9" rx="1"/>
+  <rect x="186" y="118" width="28" height="8" fill="#FFD700" opacity="0.9" rx="1"/>
+  <rect x="186" y="146" width="28" height="8" fill="#FFD700" opacity="0.9" rx="1"/>
+  <rect x="186" y="174" width="28" height="8" fill="#FFD700" opacity="0.9" rx="1"/>
+  <rect x="189" y="77" width="5" height="126" fill="rgba(255,255,255,0.38)" rx="2"/>
+  <ellipse cx="200" cy="75" rx="14" ry="4" fill="#2a3a4c"/>
+  <!-- Lock/key icon on middle -->
+  <rect x="193" y="194" width="14" height="10" fill="rgba(0,0,0,0.4)" rx="2" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+  <path d="M197 194 Q197 188 203 188 Q209 188 209 194" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Right bollard -->
+  <rect x="267" y="100" width="28" height="108" fill="url(#steel)" rx="3"/>
+  <rect x="267" y="115" width="28" height="8" fill="#FFD700" opacity="0.9" rx="1"/>
+  <rect x="267" y="140" width="28" height="8" fill="#FFD700" opacity="0.9" rx="1"/>
+  <rect x="267" y="165" width="28" height="8" fill="#FFD700" opacity="0.9" rx="1"/>
+  <rect x="270" y="102" width="5" height="104" fill="rgba(255,255,255,0.35)" rx="2"/>
+  <ellipse cx="281" cy="100" rx="14" ry="4" fill="#2a3a4c"/>
+  <!-- Key slot on right bollard -->
+  <rect x="275" y="190" width="12" height="15" fill="rgba(0,0,0,0.3)" rx="2" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="281" cy="196" r="3" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.2"/>
+  <!-- Ground base sockets with holes -->
+  <rect x="103" y="202" width="32" height="8" fill="#1e2a38" rx="3"/>
+  <rect x="184" y="202" width="32" height="8" fill="#1e2a38" rx="3"/>
+  <rect x="265" y="202" width="32" height="8" fill="#1e2a38" rx="3"/>
+  <!-- Chain linking them (optional) -->
+  <path d="M133 170 Q160 185 186 170" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-dasharray="6,4"/>
+  <path d="M214 170 Q241 185 267 170" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="2" stroke-dasharray="6,4"/>
+  <!-- Label -->
+  <text x="200" y="240" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">MANUAL REMOVABLE BOLLARDS</text>
+</svg>

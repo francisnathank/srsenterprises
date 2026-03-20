@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a88cc"/>
+      <stop offset="100%" stop-color="#00a0b8"/>
+    </linearGradient>
+    <linearGradient id="frameV" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a3a4a"/>
+      <stop offset="50%" stop-color="#445566"/>
+      <stop offset="100%" stop-color="#2a3a4a"/>
+    </linearGradient>
+    <linearGradient id="bars" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#556677"/>
+      <stop offset="50%" stop-color="#99aacc"/>
+      <stop offset="100%" stop-color="#556677"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Floor -->
+  <rect x="0" y="210" width="400" height="40" fill="rgba(0,0,0,0.28)"/>
+  <line x1="0" y1="210" x2="400" y2="210" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+  <!-- Ceiling bar -->
+  <rect x="140" y="25" width="120" height="12" fill="#1e2e3e" rx="4"/>
+  <rect x="140" y="25" width="120" height="6" fill="#2a3a4c" rx="4"/>
+  <!-- Full height frame - Left post -->
+  <rect x="140" y="25" width="18" height="188" fill="url(#frameV)" rx="3"/>
+  <rect x="143" y="27" width="5" height="184" fill="rgba(255,255,255,0.25)" rx="2"/>
+  <!-- Full height frame - Right post -->
+  <rect x="242" y="25" width="18" height="188" fill="url(#frameV)" rx="3"/>
+  <rect x="245" y="27" width="5" height="184" fill="rgba(255,255,255,0.25)" rx="2"/>
+  <!-- Rotating cage bars (6 vertical bars in cage) -->
+  <!-- Cage rotates — showing bars distributed around circle -->
+  <!-- 2 bars forming visible rotating section -->
+  <rect x="168" y="28" width="8" height="184" fill="url(#bars)" rx="3"/>
+  <rect x="224" y="28" width="8" height="184" fill="url(#bars)" rx="3"/>
+  <!-- Two more partially visible (behind frame - alpha reduction) -->
+  <rect x="186" y="28" width="8" height="184" fill="url(#bars)" rx="3" opacity="0.7"/>
+  <rect x="206" y="28" width="8" height="184" fill="url(#bars)" rx="3" opacity="0.7"/>
+  <!-- Cross bar indicators (top, middle, bottom) -->
+  <rect x="158" y="35" width="84" height="6" fill="#445566" rx="2" opacity="0.8"/>
+  <rect x="158" y="113" width="84" height="6" fill="#445566" rx="2" opacity="0.8"/>
+  <rect x="158" y="205" width="84" height="5" fill="#445566" rx="2" opacity="0.8"/>
+  <!-- Cage rotation pivot point -->
+  <circle cx="200" cy="25" r="8" fill="#1e2e3e" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+  <circle cx="200" cy="25" r="4" fill="#334455"/>
+  <circle cx="200" cy="210" r="8" fill="#1e2e3e" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+  <circle cx="200" cy="210" r="4" fill="#334455"/>
+  <!-- Access reader integrated into left post -->
+  <rect x="110" y="105" width="34" height="50" fill="#1a2a3a" stroke="rgba(0,180,255,0.5)" stroke-width="1.5" rx="5"/>
+  <rect x="115" y="110" width="24" height="18" fill="rgba(0,0,0,0.4)" rx="2"/>
+  <text x="127" y="122" text-anchor="middle" fill="rgba(0,255,150,0.8)" font-family="monospace" font-size="7">RFID</text>
+  <circle cx="118" cy="138" r="3.5" fill="#00ff88"/>
+  <circle cx="127" cy="138" r="3.5" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="136" cy="138" r="3.5" fill="rgba(255,255,255,0.2)"/>
+  <!-- Speaker/alarm on right post -->
+  <rect x="256" y="105" width="30" height="28" fill="#1a2a3a" stroke="rgba(255,255,255,0.2)" stroke-width="1" rx="4"/>
+  <circle cx="271" cy="119" r="8" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+  <circle cx="271" cy="119" r="4" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <!-- Label -->
+  <text x="200" y="242" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">FULL HEIGHT TURNSTILE</text>
+</svg>

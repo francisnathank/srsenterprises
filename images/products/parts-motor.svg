@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a5fc1"/>
+      <stop offset="100%" stop-color="#5c3a8a"/>
+    </linearGradient>
+    <linearGradient id="motorBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3a4a5a"/>
+      <stop offset="30%" stop-color="#667788"/>
+      <stop offset="70%" stop-color="#8899aa"/>
+      <stop offset="100%" stop-color="#3a4a5a"/>
+    </linearGradient>
+    <linearGradient id="shaft" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#556677"/>
+      <stop offset="50%" stop-color="#aabbcc"/>
+      <stop offset="100%" stop-color="#556677"/>
+    </linearGradient>
+    <linearGradient id="coil" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cc4400"/>
+      <stop offset="50%" stop-color="#ff8833"/>
+      <stop offset="100%" stop-color="#cc4400"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Motor housing (cylindrical body) -->
+  <!-- End caps left -->
+  <ellipse cx="108" cy="125" rx="18" ry="52" fill="#2a3a4a" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+  <!-- Motor body (tubular) -->
+  <rect x="108" y="73" width="180" height="104" fill="url(#motorBody)" rx="0"/>
+  <!-- End caps right -->
+  <ellipse cx="288" cy="125" rx="18" ry="52" fill="#2a3a4a" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+  <!-- Ellipse left visible arc (front) -->
+  <ellipse cx="108" cy="125" rx="18" ry="52" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+  <!-- Motor cooling fins (horizontal stripes on body) -->
+  <rect x="125" y="73" width="5" height="104" fill="rgba(0,0,0,0.25)"/>
+  <rect x="140" y="73" width="5" height="104" fill="rgba(0,0,0,0.25)"/>
+  <rect x="155" y="73" width="5" height="104" fill="rgba(0,0,0,0.25)"/>
+  <rect x="170" y="73" width="5" height="104" fill="rgba(0,0,0,0.25)"/>
+  <rect x="185" y="73" width="5" height="104" fill="rgba(0,0,0,0.25)"/>
+  <rect x="200" y="73" width="5" height="104" fill="rgba(0,0,0,0.25)"/>
+  <rect x="215" y="73" width="5" height="104" fill="rgba(0,0,0,0.25)"/>
+  <rect x="230" y="73" width="5" height="104" fill="rgba(0,0,0,0.25)"/>
+  <rect x="245" y="73" width="5" height="104" fill="rgba(0,0,0,0.25)"/>
+  <rect x="260" y="73" width="5" height="104" fill="rgba(0,0,0,0.25)"/>
+  <!-- Coil windings visible on body sides -->
+  <path d="M118 85 Q135 72 152 85 Q169 98 186 85" fill="none" stroke="url(#coil)" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+  <path d="M118 100 Q135 87 152 100 Q169 113 186 100" fill="none" stroke="url(#coil)" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <!-- Shaft extend left -->
+  <rect x="40" y="121" width="70" height="8" fill="url(#shaft)" rx="4"/>
+  <!-- Shaft end left coupling -->
+  <rect x="38" y="117" width="16" height="16" fill="#445566" rx="2" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <!-- Keyway slot on shaft -->
+  <rect x="42" y="121" width="30" height="3" fill="rgba(0,0,0,0.4)" rx="1"/>
+  <!-- Shaft extend right -->
+  <rect x="288" y="121" width="48" height="8" fill="url(#shaft)" rx="4"/>
+  <!-- Shaft end right (connected to gearbox flange) -->
+  <rect x="332" y="112" width="22" height="26" fill="#2a3a4a" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" rx="3"/>
+  <circle cx="343" cy="125" r="9" fill="#334455" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+  <circle cx="343" cy="125" r="4" fill="#1a2a3a"/>
+  <!-- Mounting feet (bottom flanges) -->
+  <rect x="128" y="172" width="40" height="12" fill="#1e2e3e" rx="3" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <circle cx="133" cy="178" r="3.5" fill="#0a1a2a" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="163" cy="178" r="3.5" fill="#0a1a2a" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <rect x="228" y="172" width="40" height="12" fill="#1e2e3e" rx="3" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <circle cx="233" cy="178" r="3.5" fill="#0a1a2a" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="263" cy="178" r="3.5" fill="#0a1a2a" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <!-- Spec label on body -->
+  <rect x="152" y="108" width="92" height="30" fill="rgba(0,0,0,0.3)" rx="3"/>
+  <text x="198" y="121" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="monospace" font-size="8">DC 24V / 4A</text>
+  <text x="198" y="132" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="monospace" font-size="7">3000 RPM</text>
+  <!-- Label -->
+  <text x="200" y="218" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">ELECTRIC MOTOR &amp; ACTUATOR</text>
+</svg>
