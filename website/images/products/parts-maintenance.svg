@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#187060"/>
+      <stop offset="100%" stop-color="#90305a"/>
+    </linearGradient>
+    <linearGradient id="toolbox" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e8c050"/>
+      <stop offset="100%" stop-color="#b87a18"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f0cc60"/>
+      <stop offset="100%" stop-color="#c89030"/>
+    </linearGradient>
+    <linearGradient id="wrench" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c8c8cc"/>
+      <stop offset="100%" stop-color="#9090a0"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Toolbox body -->
+  <rect x="120" y="130" width="160" height="80" fill="url(#toolbox)" rx="4" stroke="rgba(0,0,0,0.4)" stroke-width="2"/>
+  <!-- Toolbox tray dividers -->
+  <line x1="180" y1="130" x2="180" y2="210" stroke="rgba(0,0,0,0.25)" stroke-width="1.5"/>
+  <line x1="240" y1="130" x2="240" y2="210" stroke="rgba(0,0,0,0.25)" stroke-width="1.5"/>
+  <!-- Toolbox latch center -->
+  <rect x="188" y="162" width="24" height="12" fill="#c0922a" rx="2" stroke="rgba(0,0,0,0.3)" stroke-width="1.5"/>
+  <rect x="194" y="165" width="12" height="6" fill="#a07018" rx="1"/>
+  <!-- Toolbox lid (open, leaning back) -->
+  <path d="M120 130 L120 100 L280 100 L280 130" fill="url(#lid)" stroke="rgba(0,0,0,0.4)" stroke-width="2"/>
+  <!-- Lid top edge -->
+  <rect x="120" y="96" width="160" height="8" fill="#c89030" rx="3" stroke="rgba(0,0,0,0.3)" stroke-width="1.5"/>
+  <!-- Handle on lid top -->
+  <path d="M175 96 C175 80 225 80 225 96" fill="none" stroke="#a07018" stroke-width="5" stroke-linecap="round"/>
+  <path d="M175 96 C175 82 225 82 225 96" fill="none" stroke="#e0a830" stroke-width="2" stroke-linecap="round"/>
+  <!-- Tools visible in tray -->
+  <!-- Spray lubricant can (left compartment) -->
+  <rect x="130" y="140" width="22" height="50" fill="#e83830" rx="3" stroke="rgba(0,0,0,0.3)" stroke-width="1"/>
+  <rect x="133" y="136" width="16" height="10" fill="#c82820" rx="2"/>
+  <rect x="138" y="130" width="6" height="10" fill="#a82010" rx="1"/>
+  <ellipse cx="141" cy="130" rx="4" ry="3" fill="#c82020"/>
+  <!-- Can label -->
+  <text x="141" y="160" text-anchor="middle" fill="white" font-family="Arial" font-size="5" font-weight="bold">LUBE</text>
+  <!-- Wrench (center compartment, diagonal) -->
+  <g transform="rotate(-25, 200, 170)">
+    <rect x="186" y="155" width="10" height="45" fill="url(#wrench)" rx="3"/>
+    <!-- Wrench head open end -->
+    <path d="M182 155 C177 148 184 140 191 143 L191 155 L182 155Z" fill="url(#wrench)"/>
+    <path d="M209 155 C214 148 207 140 200 143 L200 155 L209 155Z" fill="url(#wrench)"/>
+    <ellipse cx="195" cy="148" rx="10" ry="8" fill="none" stroke="url(#wrench)" stroke-width="5"/>
+    <ellipse cx="195" cy="148" rx="5" ry="4" fill="#c8c8c8"/>
+    <!-- Wrench bottom grip end -->
+    <rect x="184" y="198" width="14" height="6" fill="#a090a0" rx="2"/>
+  </g>
+  <!-- Screwdriver (right compartment) -->
+  <g transform="rotate(20, 262, 168)">
+    <rect x="256" y="142" width="12" height="35" fill="#2070cc" rx="3" stroke="rgba(0,0,0,0.2)" stroke-width="1"/>
+    <!-- Metal shaft -->
+    <rect x="259" y="177" width="6" height="22" fill="#c0c0c0" rx="1"/>
+    <!-- Phillips tip -->
+    <polygon points="262,199 265,202 262,205 259,202" fill="#a0a0a0"/>
+    <line x1="262" y1="199" x2="262" y2="205" stroke="#808080" stroke-width="1"/>
+    <line x1="259" y1="202" x2="265" y2="202" stroke="#808080" stroke-width="1"/>
+  </g>
+  <!-- Foam insert padding in tray (red) -->
+  <rect x="122" y="162" width="56" height="8" fill="rgba(180,0,0,0.2)" rx="1"/>
+  <rect x="182" y="162" width="56" height="8" fill="rgba(180,0,0,0.15)" rx="1"/>
+  <rect x="242" y="162" width="36" height="8" fill="rgba(180,0,0,0.15)" rx="1"/>
+  <!-- Label on toolbox body -->
+  <text x="200" y="195" text-anchor="middle" fill="rgba(0,0,0,0.45)" font-family="Arial" font-size="8" font-weight="bold" letter-spacing="1">SERVICE KIT</text>
+  <!-- Caption -->
+  <text x="200" y="242" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">MAINTENANCE &amp; SERVICE KITS</text>
+</svg>

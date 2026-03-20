@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#228855"/>
+      <stop offset="100%" stop-color="#1a7a6a"/>
+    </linearGradient>
+    <linearGradient id="door" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3a4a5a"/>
+      <stop offset="50%" stop-color="#5a6a7a"/>
+      <stop offset="100%" stop-color="#3a4a5a"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#556677"/>
+      <stop offset="50%" stop-color="#aabbcc"/>
+      <stop offset="100%" stop-color="#556677"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Wall on right -->
+  <rect x="255" y="40" width="80" height="180" fill="rgba(255,255,255,0.1)" rx="2" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+  <!-- Door on left (partially open) -->
+  <rect x="105" y="45" width="110" height="168" fill="url(#door)" rx="4" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <!-- Door panel details -->
+  <rect x="115" y="60" width="40" height="55" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)" stroke-width="1" rx="2"/>
+  <rect x="165" y="60" width="40" height="55" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)" stroke-width="1" rx="2"/>
+  <rect x="115" y="130" width="90" height="65" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.12)" stroke-width="1" rx="2"/>
+  <!-- Door edge (right edge where bolt lives) -->
+  <rect x="211" y="45" width="8" height="168" fill="rgba(255,255,255,0.12)" rx="2"/>
+  <!-- Door frame on right wall -->
+  <rect x="255" y="45" width="10" height="168" fill="rgba(255,255,255,0.12)" rx="2"/>
+  <!-- Electric bolt lock body on door edge -->
+  <rect x="208" y="95" width="50" height="38" fill="#1e2e3e" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" rx="4"/>
+  <!-- Bolt mechanism -->
+  <rect x="255" y="108" width="38" height="10" fill="url(#bolt)" rx="4"/>
+  <!-- Bolt tip (extended into strike plate) -->
+  <rect x="290" y="106" width="14" height="14" fill="#aabbcc" rx="2"/>
+  <!-- Strike plate on wall/frame -->
+  <rect x="256" y="100" width="12" height="22" fill="#445566" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" rx="3"/>
+  <rect x="259" y="106" width="6" height="10" fill="#1e2e3e" rx="1"/>
+  <!-- Lock body details -->
+  <circle cx="220" cy="114" r="6" fill="#2a3a4a" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+  <circle cx="220" cy="114" r="2.5" fill="#334455"/>
+  <!-- Motor icon on lock body -->
+  <rect x="228" y="108" width="22" height="10" fill="#334455" rx="2"/>
+  <circle cx="250" cy="113" r="5" fill="#2a3a4a" stroke="#557799" stroke-width="1.5"/>
+  <text x="239" y="114" fill="rgba(255,255,255,0.5)" font-family="monospace" font-size="6">M</text>
+  <!-- LED indicator on lock body -->
+  <circle cx="216" cy="125" r="3.5" fill="#00ff88"/>
+  <!-- Wires from lock to controller -->
+  <path d="M208 114 L175 114 L175 170" fill="none" stroke="rgba(0,255,136,0.4)" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- Controller box lower left area -->
+  <rect x="92" y="155" width="50" height="48" fill="#1e2e3e" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" rx="5"/>
+  <rect x="97" y="160" width="40" height="16" fill="rgba(0,0,0,0.4)" rx="2"/>
+  <text x="117" y="171" text-anchor="middle" fill="rgba(0,255,150,0.7)" font-family="monospace" font-size="7">BOLT</text>
+  <text x="117" y="179" text-anchor="middle" fill="rgba(0,255,150,0.7)" font-family="monospace" font-size="7">LOCK</text>
+  <circle cx="100" cy="192" r="3.5" fill="#22ee88"/>
+  <circle cx="112" cy="192" r="3.5" fill="rgba(255,255,255,0.2)"/>
+  <circle cx="124" cy="192" r="3.5" fill="#ff4455"/>
+  <!-- Door handle -->
+  <rect x="200" y="130" width="6" height="25" fill="rgba(255,255,255,0.4)" rx="3"/>
+  <rect x="196" y="130" width="14" height="5" fill="rgba(255,255,255,0.4)" rx="2"/>
+  <!-- Label -->
+  <text x="200" y="242" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">ELECTRIC BOLT LOCK</text>
+</svg>

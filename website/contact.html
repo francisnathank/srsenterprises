@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SRS Enterprises</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header>
+        <nav>
+            <div class="logo">
+                <div class="logo-icon"></div>
+                <div class="logo-text">
+                    <span class="brand-name">SRS</span>
+                    <span class="brand-sub">Enterprises</span>
+                </div>
+            </div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                
+                <li><a href="spare-parts.html">Spares and Service</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+            <div class="mobile-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contact Hero + Form (full-page layout) -->
+    <div class="contact-page">
+
+        <!-- Left Panel -->
+        <div class="cp-left">
+            <div class="cp-left-inner">
+                <h1 class="cp-title">Let's Work<br>Together</h1>
+                <p class="cp-subtitle">Reach out for product inquiries, technical support, or a custom quote. Our team responds within 24 hours.</p>
+
+                <div class="cp-cards">
+                    <div class="cp-card">
+                        <div class="cp-card-icon">📍</div>
+                        <div class="cp-card-body">
+                            <span class="cp-card-label">Office</span>
+                            <p>3/65 Annai therasa street<br>Gandhi nagar, Veppoor<br>Arcot, Tamil Nadu 632509</p>
+                        </div>
+                    </div>
+                    <div class="cp-card">
+                        <div class="cp-card-icon">📞</div>
+                        <div class="cp-card-body">
+                            <span class="cp-card-label">Phone</span>
+                            <p>+91 8124213906</p>
+                        </div>
+                    </div>
+                    <div class="cp-card">
+                        <div class="cp-card-icon">📧</div>
+                        <div class="cp-card-body">
+                            <span class="cp-card-label">Email</span>
+                            <p>sugumaryogi77@gmail.com<br>srsenterprisesservice.20@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="cp-card">
+                        <div class="cp-card-icon">⏰</div>
+                        <div class="cp-card-body">
+                            <span class="cp-card-label">Hours</span>
+                            <p>Mon–Fri: 9:00 AM – 6:00 PM<br>Sat: 10:00 AM – 4:00 PM<br>Emergency: 24/7</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cp-map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1000!2d79.3!3d12.9!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x9d2920ffb353c1fe!2sSRS%20Enterprises!5e0!3m2!1sen!2sin!4v1"
+                        width="100%" height="180" style="border:0;display:block;border-radius:10px;"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                        title="SRS Enterprises Location">
+                    </iframe>
+                    <a href="https://www.google.com/maps/place/SRS+Enterprises/data=!4m2!3m1!1s0x0:0x9d2920ffb353c1fe?sa=X&ved=1t:2428&ictx=111"
+                       target="_blank" rel="noopener noreferrer" class="cp-map-link">
+                        📍 Get Directions →
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Panel -->
+        <div class="cp-right">
+            <div class="cp-form-wrap">
+                <h2 class="cp-form-title">Send a Message</h2>
+                <p class="cp-form-sub">Fill in the form below and we'll get back to you shortly.</p>
+
+                <form id="contactForm" onsubmit="sendEmail(event)" class="cp-form">
+                    <div class="cp-row">
+                        <div class="cp-field">
+                            <label for="name">Full Name <span>*</span></label>
+                            <input type="text" id="name" name="name" required placeholder="Your full name">
+                        </div>
+                        <div class="cp-field">
+                            <label for="email">Email <span>*</span></label>
+                            <input type="email" id="email" name="email" required placeholder="you@example.com">
+                        </div>
+                    </div>
+                    <div class="cp-row">
+                        <div class="cp-field">
+                            <label for="phone">Phone</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX">
+                        </div>
+                        <div class="cp-field">
+                            <label for="company">Company</label>
+                            <input type="text" id="company" name="company" placeholder="Your company name">
+                        </div>
+                    </div>
+                    <div class="cp-row">
+                        <div class="cp-field">
+                            <label for="subject">Subject <span>*</span></label>
+                            <input type="text" id="subject" name="subject" required placeholder="What is this about?">
+                        </div>
+                        <div class="cp-field">
+                            <label for="inquiry">Type of Inquiry <span>*</span></label>
+                            <select id="inquiry" name="inquiry" required>
+                                <option value="">Select an option</option>
+                                <option value="product">Product Information</option>
+                                <option value="spare-parts">Spare Parts Request</option>
+                                <option value="service">Service Request</option>
+                                <option value="quote">Request a Quote</option>
+                                <option value="support">Technical Support</option>
+                                <option value="general">General Inquiry</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="cp-field cp-full">
+                        <label for="message">Message <span>*</span></label>
+                        <textarea id="message" name="message" required placeholder="Tell us more about your inquiry..."></textarea>
+                    </div>
+                    <button type="submit" class="cp-submit">Send Message ➔</button>
+                </form>
+
+                <script>
+                    function sendEmail(e) {
+                        e.preventDefault();
+                        var name = document.getElementById('name').value;
+                        var email = document.getElementById('email').value;
+                        var phone = document.getElementById('phone').value;
+                        var company = document.getElementById('company').value;
+                        var subject = document.getElementById('subject').value;
+                        var inquiry = document.getElementById('inquiry').value;
+                        var message = document.getElementById('message').value;
+                        var body = 'Name: ' + name + '\n' +
+                                   'Email: ' + email + '\n' +
+                                   'Phone: ' + phone + '\n' +
+                                   'Company: ' + company + '\n' +
+                                   'Inquiry Type: ' + inquiry + '\n\n' +
+                                   'Message:\n' + message;
+                        var recipients = 'sugumaryogi77@gmail.com,srsenterprisesservice.20@gmail.com';
+                        var subjectText = 'SRS Enterprises - ' + subject;
+                        var mailtoLink = 'mailto:' + recipients +
+                            '?subject=' + encodeURIComponent(subjectText) +
+                            '&body=' + encodeURIComponent(body);
+
+                        // Try native mail app first.
+                        window.location.href = mailtoLink;
+
+                        // Fallback to Gmail compose if no mail client opens.
+                        setTimeout(function() {
+                            if (!document.hidden) {
+                                var gmailLink = 'https://mail.google.com/mail/?view=cm&fs=1' +
+                                    '&to=' + encodeURIComponent(recipients) +
+                                    '&su=' + encodeURIComponent(subjectText) +
+                                    '&body=' + encodeURIComponent(body);
+                                var opened = window.open(gmailLink, '_blank');
+                                if (!opened) {
+                                    window.location.href = gmailLink;
+                                }
+                                alert('No default mail app was detected. Gmail compose has been opened as a fallback.');
+                            }
+                        }, 900);
+                    }
+                </script>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

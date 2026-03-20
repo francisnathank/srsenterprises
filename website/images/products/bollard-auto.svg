@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4a5fc1"/>
+      <stop offset="100%" stop-color="#5c3a8a"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#607090"/>
+      <stop offset="35%" stop-color="#bdd0e8"/>
+      <stop offset="60%" stop-color="#e0ecf8"/>
+      <stop offset="100%" stop-color="#607090"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a3a4c"/>
+      <stop offset="50%" stop-color="#445566"/>
+      <stop offset="100%" stop-color="#2a3a4c"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+    <filter id="dropshadow">
+      <feDropShadow dx="4" dy="4" stdDeviation="5" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Ground surface -->
+  <rect x="0" y="205" width="400" height="45" fill="rgba(0,0,0,0.28)"/>
+  <line x1="0" y1="205" x2="400" y2="205" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+  <line x1="130" y1="205" x2="270" y2="205" stroke="rgba(255,255,0,0.4)" stroke-width="2" stroke-dasharray="12,8"/>
+  <!-- Underground flange -->
+  <ellipse cx="200" cy="205" rx="42" ry="10" fill="#1e2e3e"/>
+  <ellipse cx="200" cy="203" rx="38" ry="8" fill="#2a3c50"/>
+  <!-- Bollard cylinder - taller (fully extended) -->
+  <rect x="183" y="45" width="34" height="162" fill="url(#steel)" rx="4" filter="url(#dropshadow)"/>
+  <!-- Yellow warning stripes -->
+  <rect x="183" y="68" width="34" height="10" fill="#FFD700" opacity="0.92" rx="1"/>
+  <rect x="183" y="96" width="34" height="10" fill="#FFD700" opacity="0.92" rx="1"/>
+  <rect x="183" y="124" width="34" height="10" fill="#FFD700" opacity="0.92" rx="1"/>
+  <rect x="183" y="152" width="34" height="10" fill="#FFD700" opacity="0.92" rx="1"/>
+  <rect x="183" y="180" width="34" height="10" fill="#FFD700" opacity="0.92" rx="1"/>
+  <!-- Cylinder shine -->
+  <rect x="191" y="47" width="6" height="156" fill="rgba(255,255,255,0.38)" rx="3"/>
+  <!-- Top cap with LED flash lights -->
+  <ellipse cx="200" cy="45" rx="17" ry="5" fill="url(#base)"/>
+  <ellipse cx="200" cy="43" rx="11" ry="3" fill="rgba(255,255,255,0.22)"/>
+  <!-- LED flash indicators on top -->
+  <rect x="185" y="36" width="30" height="10" fill="#2a3a4c" rx="3"/>
+  <circle cx="193" cy="41" r="3.5" fill="#ff4400" filter="url(#glow)"/>
+  <circle cx="200" cy="41" r="3.5" fill="#ff4400" filter="url(#glow)"/>
+  <circle cx="207" cy="41" r="3.5" fill="#ff4400" filter="url(#glow)"/>
+  <!-- Flash glow rings -->
+  <circle cx="193" cy="41" r="6" fill="none" stroke="#ff6600" stroke-width="1" opacity="0.5"/>
+  <circle cx="207" cy="41" r="6" fill="none" stroke="#ff6600" stroke-width="1" opacity="0.5"/>
+  <!-- Ground shadow -->
+  <ellipse cx="200" cy="205" rx="22" ry="5" fill="rgba(0,0,0,0.35)"/>
+  <!-- Remote signal icon top right -->
+  <text x="310" y="50" fill="rgba(255,255,255,0.7)" font-family="Arial" font-size="22">📡</text>
+  <!-- Wireless signal arcs -->
+  <path d="M 295 70 Q 310 55 325 70" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M 288 75 Q 310 50 332 75" fill="none" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- PLC controller box left side -->
+  <rect x="94" y="148" width="52" height="58" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" rx="5"/>
+  <text x="120" y="162" text-anchor="middle" fill="rgba(255,255,255,0.55)" font-family="Arial" font-size="7" font-weight="700">PLC</text>
+  <rect x="101" y="165" width="38" height="14" fill="rgba(0,0,0,0.3)" rx="2"/>
+  <text x="120" y="175" text-anchor="middle" fill="rgba(0,255,150,0.8)" font-family="monospace" font-size="6">ACTIVE</text>
+  <circle cx="108" cy="192" r="4" fill="#22ee88"/>
+  <circle cx="120" cy="192" r="4" fill="#ff4455"/>
+  <circle cx="132" cy="192" r="4" fill="#0088ff"/>
+  <!-- Label -->
+  <text x="200" y="240" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">FULLY AUTOMATIC BOLLARD</text>
+</svg>

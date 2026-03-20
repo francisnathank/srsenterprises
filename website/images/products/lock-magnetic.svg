@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#228855"/>
+      <stop offset="100%" stop-color="#1a7a6a"/>
+    </linearGradient>
+    <linearGradient id="door" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3a4a5a"/>
+      <stop offset="50%" stop-color="#5a6a7a"/>
+      <stop offset="100%" stop-color="#3a4a5a"/>
+    </linearGradient>
+    <linearGradient id="lockbody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#334455"/>
+      <stop offset="50%" stop-color="#667788"/>
+      <stop offset="100%" stop-color="#334455"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Wall background -->
+  <rect x="80" y="40" width="240" height="180" fill="rgba(255,255,255,0.08)" rx="4"/>
+  <!-- Door frame -->
+  <rect x="140" y="55" width="120" height="170" fill="url(#door)" rx="4" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <!-- Door panel detail (wood-like) -->
+  <rect x="150" y="70" width="45" height="60" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.15)" stroke-width="1" rx="2"/>
+  <rect x="205" y="70" width="45" height="60" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.15)" stroke-width="1" rx="2"/>
+  <rect x="150" y="145" width="100" height="60" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.15)" stroke-width="1" rx="2"/>
+  <!-- Door frame surround -->
+  <rect x="136" y="51" width="16" height="178" fill="rgba(255,255,255,0.12)" rx="3"/>
+  <rect x="260" y="51" width="8" height="178" fill="rgba(255,255,255,0.09)" rx="2"/>
+  <!-- Magnetic lock body (mounted on top of door frame) -->
+  <rect x="140" y="52" width="70" height="22" fill="url(#lockbody)" rx="3" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+  <rect x="143" y="54" width="64" height="5" fill="rgba(255,255,255,0.15)" rx="1"/>
+  <!-- Magnetic lock mounting screws -->
+  <circle cx="150" cy="63" r="3" fill="#2a3a4a" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+  <line x1="148" y1="61" x2="152" y2="65" stroke="rgba(255,255,255,0.3)" stroke-width="0.8"/>
+  <line x1="148" y1="65" x2="152" y2="61" stroke="rgba(255,255,255,0.3)" stroke-width="0.8"/>
+  <circle cx="200" cy="63" r="3" fill="#2a3a4a" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+  <line x1="198" y1="61" x2="202" y2="65" stroke="rgba(255,255,255,0.3)" stroke-width="0.8"/>
+  <line x1="198" y1="65" x2="202" y2="61" stroke="rgba(255,255,255,0.3)" stroke-width="0.8"/>
+  <!-- Magnetic lock activation LED -->
+  <circle cx="170" cy="63" r="4" fill="#00ff88" filter="url(#glow)"/>
+  <text x="170" y="50" text-anchor="middle" fill="rgba(0,255,136,0.7)" font-family="monospace" font-size="7">LOCKED</text>
+  <!-- Armature plate on door top edge -->
+  <rect x="140" y="74" width="70" height="8" fill="#445566" rx="2" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+  <!-- Connecting wire schematic on door frame -->
+  <path d="M140 56 L105 56 L105 150" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="2" stroke-linecap="round"/>
+  <!-- Control unit box on wall left -->
+  <rect x="82" y="130" width="48" height="60" fill="#1e2e3e" stroke="rgba(255,255,255,0.3)" stroke-width="1.5" rx="5"/>
+  <rect x="86" y="135" width="40" height="20" fill="rgba(0,0,0,0.4)" rx="3"/>
+  <text x="106" y="148" text-anchor="middle" fill="rgba(0,255,150,0.7)" font-family="monospace" font-size="7">MAG-</text>
+  <text x="106" y="156" text-anchor="middle" fill="rgba(0,255,150,0.7)" font-family="monospace" font-size="7">LOCK</text>
+  <circle cx="92" cy="170" r="4" fill="#00ff88"/>
+  <circle cx="106" cy="170" r="4" fill="#ff4455"/>
+  <rect x="90" y="179" width="32" height="6" fill="rgba(255,255,255,0.15)" rx="2" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <!-- Power cable -->
+  <path d="M130 160 L130 63 L140 63" fill="none" stroke="rgba(0,255,136,0.4)" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <!-- Label -->
+  <text x="200" y="242" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">ELECTROMAGNETIC DOOR LOCK</text>
+</svg>

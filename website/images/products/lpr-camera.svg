@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a3a6a"/>
+      <stop offset="100%" stop-color="#2a2050"/>
+    </linearGradient>
+    <linearGradient id="camBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a3a4a"/>
+      <stop offset="50%" stop-color="#445566"/>
+      <stop offset="100%" stop-color="#2a3a4a"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Mounting arm/bracket -->
+  <rect x="58" y="60" width="10" height="90" fill="#334455" rx="3"/>
+  <rect x="58" y="60" width="58" height="10" fill="#334455" rx="3"/>
+  <!-- Camera housing (main body) -->
+  <rect x="98" y="48" width="105" height="55" fill="url(#camBody)" rx="8" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+  <!-- Camera lens barrel -->
+  <circle cx="148" cy="75" r="22" fill="#1a2a3a" stroke="rgba(0,180,255,0.5)" stroke-width="2"/>
+  <circle cx="148" cy="75" r="17" fill="#0a1520" stroke="rgba(0,180,255,0.4)" stroke-width="1.5"/>
+  <circle cx="148" cy="75" r="12" fill="#050f18" stroke="rgba(100,200,255,0.3)" stroke-width="1"/>
+  <circle cx="148" cy="75" r="6" fill="#0a1828"/>
+  <!-- Lens glint -->
+  <ellipse cx="142" cy="68" rx="4" ry="3" fill="rgba(200,230,255,0.3)" transform="rotate(-30, 142, 68)"/>
+  <!-- IR LEDs around lens -->
+  <circle cx="132" cy="60" r="3.5" fill="#880000"/>
+  <circle cx="165" cy="60" r="3.5" fill="#880000"/>
+  <circle cx="172" cy="75" r="3.5" fill="#880000"/>
+  <circle cx="165" cy="90" r="3.5" fill="#880000"/>
+  <circle cx="132" cy="90" r="3.5" fill="#880000"/>
+  <circle cx="125" cy="75" r="3.5" fill="#880000"/>
+  <!-- Camera sunshade/hood -->
+  <rect x="98" y="42" width="108" height="12" fill="#222d3a" rx="4"/>
+  <line x1="100" y1="48" x2="204" y2="48" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  <!-- Status indicator on back of camera -->
+  <circle cx="190" cy="70" r="4" fill="#22ee88"/>
+  <text x="190" y="82" text-anchor="middle" fill="rgba(0,255,136,0.6)" font-family="monospace" font-size="6">REC</text>
+  <!-- Detection cone lines going down right toward vehicle -->
+  <path d="M203 75 L330 145" stroke="rgba(0,200,255,0.25)" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <path d="M203 85 L330 175" stroke="rgba(0,200,255,0.25)" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <!-- Vehicle silhouette (simple car outline from above) -->
+  <rect x="240" y="155" width="120" height="48" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.25)" stroke-width="1" rx="8"/>
+  <!-- Car windows -->
+  <rect x="255" y="162" width="35" height="18" fill="rgba(0,150,255,0.2)" stroke="rgba(0,180,255,0.3)" stroke-width="1" rx="3"/>
+  <rect x="298" y="162" width="40" height="18" fill="rgba(0,150,255,0.15)" stroke="rgba(0,180,255,0.3)" stroke-width="1" rx="3"/>
+  <!-- License plate (highlighted in scan color) -->
+  <rect x="252" y="186" width="88" height="12" fill="rgba(255,255,0,0.2)" stroke="rgba(255,255,0,0.7)" stroke-width="1.5" rx="2"/>
+  <text x="296" y="195" text-anchor="middle" fill="rgba(255,255,0,0.85)" font-family="monospace" font-size="7" font-weight="700" letter-spacing="2">TN 32 AB 1234</text>
+  <!-- OCR detection box overlay -->
+  <rect x="252" y="186" width="88" height="12" fill="none" stroke="rgba(0,255,100,0.8)" stroke-width="1.5" rx="2"/>
+  <rect x="248" y="183" width="6" height="6" fill="none" stroke="rgba(0,255,100,0.8)" stroke-width="1.5"/>
+  <rect x="334" y="183" width="6" height="6" fill="none" stroke="rgba(0,255,100,0.8)" stroke-width="1.5"/>
+  <!-- Label -->
+  <text x="200" y="242" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">LICENSE PLATE RECOGNITION CAMERA</text>
+</svg>

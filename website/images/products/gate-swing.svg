@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c0609a"/>
+      <stop offset="100%" stop-color="#c04050"/>
+    </linearGradient>
+    <linearGradient id="post" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#445566"/>
+      <stop offset="40%" stop-color="#8899aa"/>
+      <stop offset="70%" stop-color="#aabbcc"/>
+      <stop offset="100%" stop-color="#445566"/>
+    </linearGradient>
+    <linearGradient id="gateLeaf" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3a4a5a"/>
+      <stop offset="50%" stop-color="#556677"/>
+      <stop offset="100%" stop-color="#3a4a5a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Ground -->
+  <rect x="0" y="200" width="400" height="50" fill="rgba(0,0,0,0.3)"/>
+  <line x1="0" y1="200" x2="400" y2="200" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+  <!-- Left pillar/post -->
+  <rect x="35" y="60" width="28" height="145" fill="url(#post)" rx="3"/>
+  <rect x="38" y="62" width="6" height="140" fill="rgba(255,255,255,0.3)" rx="2"/>
+  <!-- Pillar cap -->
+  <rect x="32" y="55" width="34" height="10" fill="#2a3a4a" rx="3"/>
+  <!-- Right pillar/post -->
+  <rect x="337" y="60" width="28" height="145" fill="url(#post)" rx="3"/>
+  <rect x="340" y="62" width="6" height="140" fill="rgba(255,255,255,0.3)" rx="2"/>
+  <rect x="334" y="55" width="34" height="10" fill="#2a3a4a" rx="3"/>
+  <!-- Left gate leaf (open - angled 45°) -->
+  <!-- Drawn as parallelogram to show swing angle -->
+  <polygon points="63,70 150,70 145,195 63,195" fill="url(#gateLeaf)" opacity="0.9"/>
+  <!-- Left leaf vertical bars -->
+  <line x1="85" y1="71" x2="84" y2="194" stroke="rgba(255,255,255,0.4)" stroke-width="7" stroke-linecap="round"/>
+  <line x1="105" y1="71" x2="104" y2="194" stroke="rgba(255,255,255,0.4)" stroke-width="7" stroke-linecap="round"/>
+  <line x1="125" y1="71" x2="124" y2="194" stroke="rgba(255,255,255,0.4)" stroke-width="7" stroke-linecap="round"/>
+  <!-- Left leaf frame lines -->
+  <line x1="63" y1="70" x2="150" y2="70" stroke="rgba(255,255,255,0.6)" stroke-width="4"/>
+  <line x1="63" y1="195" x2="145" y2="195" stroke="rgba(255,255,255,0.6)" stroke-width="4"/>
+  <!-- Left hinge -->
+  <rect x="59" y="85" width="12" height="16" fill="#1a2a3a" rx="2" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+  <rect x="59" y="140" width="12" height="16" fill="#1a2a3a" rx="2" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+  <!-- Right gate leaf (open - mirror) -->
+  <polygon points="337,70 250,70 255,195 337,195" fill="url(#gateLeaf)" opacity="0.9"/>
+  <!-- Right leaf vertical bars -->
+  <line x1="315" y1="71" x2="316" y2="194" stroke="rgba(255,255,255,0.4)" stroke-width="7" stroke-linecap="round"/>
+  <line x1="295" y1="71" x2="296" y2="194" stroke="rgba(255,255,255,0.4)" stroke-width="7" stroke-linecap="round"/>
+  <line x1="275" y1="71" x2="276" y2="194" stroke="rgba(255,255,255,0.4)" stroke-width="7" stroke-linecap="round"/>
+  <line x1="337" y1="70" x2="250" y2="70" stroke="rgba(255,255,255,0.6)" stroke-width="4"/>
+  <line x1="337" y1="195" x2="255" y2="195" stroke="rgba(255,255,255,0.6)" stroke-width="4"/>
+  <!-- Right hinge -->
+  <rect x="329" y="85" width="12" height="16" fill="#1a2a3a" rx="2" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+  <rect x="329" y="140" width="12" height="16" fill="#1a2a3a" rx="2" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+  <!-- Open gap between leaves -->
+  <!-- Swing arc indicator left -->
+  <path d="M150 130 Q190 115 200 130" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <path d="M250 130 Q210 115 200 130" fill="none" stroke="rgba(255,255,255,0.45)" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <!-- Label -->
+  <text x="200" y="240" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">AUTOMATIC SWING GATE</text>
+</svg>

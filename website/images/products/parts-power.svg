@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#228855"/>
+      <stop offset="100%" stop-color="#1a7a6a"/>
+    </linearGradient>
+    <linearGradient id="psu" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a3a4a"/>
+      <stop offset="50%" stop-color="#3a4a5a"/>
+      <stop offset="100%" stop-color="#2a3a4a"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- PSU main housing (rectangular box) -->
+  <rect x="90" y="60" width="220" height="140" fill="url(#psu)" rx="8" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+  <!-- PSU top vent grille -->
+  <rect x="90" y="60" width="220" height="22" fill="#1e2e3e" rx="8"/>
+  <rect x="90" y="71" width="220" height="11" fill="#1e2e3e"/>
+  <!-- Vent slots on top -->
+  <rect x="105" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="115" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="125" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="135" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="145" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="155" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="165" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="175" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="185" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="195" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="205" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="215" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="225" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="235" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="245" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="255" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="265" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="275" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <rect x="285" y="63" width="6" height="14" fill="rgba(0,0,0,0.5)" rx="1"/>
+  <!-- Output terminal blocks (right side) -->
+  <rect x="285" y="90" width="26" height="98" fill="#1a2a3a" rx="4" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <!-- Terminal screws -->
+  <rect x="289" y="95" width="18" height="10" fill="#334455" rx="2"/>
+  <circle cx="298" cy="100" r="3.5" fill="#1a2a3a" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+  <line x1="296" y1="98" x2="300" y2="102" stroke="rgba(255,255,255,0.3)" stroke-width="0.8"/>
+  <rect x="289" y="110" width="18" height="10" fill="#334455" rx="2"/>
+  <circle cx="298" cy="115" r="3.5" fill="#1a2a3a" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+  <rect x="289" y="125" width="18" height="10" fill="#334455" rx="2"/>
+  <circle cx="298" cy="130" r="3.5" fill="#1a2a3a" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+  <!-- Output labels -->
+  <text x="280" y="103" text-anchor="end" fill="rgba(255,200,0,0.6)" font-family="monospace" font-size="6">+24V</text>
+  <text x="280" y="118" text-anchor="end" fill="rgba(255,200,0,0.6)" font-family="monospace" font-size="6">+12V</text>
+  <text x="280" y="133" text-anchor="end" fill="rgba(255,200,0,0.6)" font-family="monospace" font-size="6">GND</text>
+  <!-- Front panel features -->
+  <!-- Power LED -->
+  <circle cx="108" cy="96" r="7" fill="#00ff88" filter="url(#glow)"/>
+  <text x="108" y="112" text-anchor="middle" fill="rgba(0,255,136,0.7)" font-family="monospace" font-size="7">PWR</text>
+  <!-- Fault LED -->
+  <circle cx="125" cy="96" r="7" fill="rgba(255,255,255,0.12)"/>
+  <text x="125" y="112" text-anchor="middle" fill="rgba(255,255,255,0.3)" font-family="monospace" font-size="7">FLT</text>
+  <!-- Voltage selector switch area -->
+  <rect x="100" y="120" width="88" height="50" fill="rgba(0,0,0,0.3)" rx="4"/>
+  <text x="144" y="140" text-anchor="middle" fill="rgba(255,200,0,0.7)" font-family="Arial" font-size="16" font-weight="900">24V</text>
+  <text x="144" y="162" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="monospace" font-size="9">5A DC</text>
+  <!-- Spec plate -->
+  <rect x="100" y="175" width="175" height="16" fill="rgba(0,0,0,0.3)" rx="2"/>
+  <text x="187" y="186" text-anchor="middle" fill="rgba(255,255,255,0.45)" font-family="monospace" font-size="7">INPUT: 100-240V AC  |  50/60Hz</text>
+  <!-- AC input connector (left side) -->
+  <rect x="86" y="110" width="8" height="30" fill="#1a2a3a" rx="2" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+  <circle cx="90" cy="118" r="2.5" fill="#0a1a2a" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="90" cy="128" r="2.5" fill="#0a1a2a" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="90" cy="138" r="2.5" fill="#0a1a2a" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <!-- Mounting holes at corners -->
+  <circle cx="96" cy="67" r="4" fill="#1a2a3a" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="304" cy="67" r="4" fill="#1a2a3a" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="96" cy="193" r="4" fill="#1a2a3a" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="304" cy="193" r="4" fill="#1a2a3a" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <!-- Label -->
+  <text x="200" y="237" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">POWER SUPPLY UNIT</text>
+</svg>

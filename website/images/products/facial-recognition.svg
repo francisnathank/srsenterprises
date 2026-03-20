@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a3a6a"/>
+      <stop offset="100%" stop-color="#2a2050"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0a1a2a"/>
+      <stop offset="100%" stop-color="#050f1a"/>
+    </linearGradient>
+    <filter id="rgbglow">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="3" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Wall backing -->
+  <rect x="108" y="30" width="184" height="195" fill="rgba(255,255,255,0.05)" rx="4"/>
+  <!-- Mounting bracket -->
+  <rect x="194" y="28" width="12" height="22" fill="#1a2a3a" rx="3"/>
+  <!-- Device body -->
+  <rect x="120" y="48" width="160" height="165" fill="#1e2e3e" rx="10" stroke="rgba(0,200,255,0.3)" stroke-width="1.5"/>
+  <!-- Color camera screen (main feature) -->
+  <rect x="130" y="58" width="140" height="100" fill="url(#screen)" rx="6" stroke="rgba(0,200,255,0.4)" stroke-width="1.5"/>
+  <!-- Face detection illustration on screen -->
+  <!-- Person face outline (simple oval) -->
+  <ellipse cx="200" cy="105" rx="30" ry="36" fill="rgba(255,220,180,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <!-- Eyes -->
+  <ellipse cx="189" cy="98" rx="5" ry="6" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+  <ellipse cx="211" cy="98" rx="5" ry="6" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+  <!-- Pupils -->
+  <ellipse cx="189" cy="99" rx="2.5" ry="3" fill="rgba(100,180,255,0.6)"/>
+  <ellipse cx="211" cy="99" rx="2.5" ry="3" fill="rgba(100,180,255,0.6)"/>
+  <!-- Nose bridge -->
+  <path d="M197 104 Q200 112 203 104" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+  <!-- Mouth -->
+  <path d="M193 118 Q200 124 207 118" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Face mesh dots overlay (AI recognition grid) -->
+  <circle cx="182" cy="90" r="1.5" fill="rgba(0,255,150,0.7)"/>
+  <circle cx="200" cy="85" r="1.5" fill="rgba(0,255,150,0.7)"/>
+  <circle cx="218" cy="90" r="1.5" fill="rgba(0,255,150,0.7)"/>
+  <circle cx="188" cy="98" r="1.5" fill="rgba(0,255,150,0.6)"/>
+  <circle cx="212" cy="98" r="1.5" fill="rgba(0,255,150,0.6)"/>
+  <circle cx="197" cy="117" r="1.5" fill="rgba(0,255,150,0.6)"/>
+  <circle cx="203" cy="117" r="1.5" fill="rgba(0,255,150,0.6)"/>
+  <circle cx="178" cy="108" r="1.5" fill="rgba(0,255,150,0.5)"/>
+  <circle cx="222" cy="108" r="1.5" fill="rgba(0,255,150,0.5)"/>
+  <circle cx="200" cy="130" r="1.5" fill="rgba(0,255,150,0.5)"/>
+  <!-- Face detection bounding box -->
+  <!-- Corner indicators (recognition box style) -->
+  <path d="M168 77 L168 68 L177 68" fill="none" stroke="rgba(0,255,100,0.9)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M232 77 L232 68 L223 68" fill="none" stroke="rgba(0,255,100,0.9)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M168 137 L168 146 L177 146" fill="none" stroke="rgba(0,255,100,0.9)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M232 137 L232 146 L223 146" fill="none" stroke="rgba(0,255,100,0.9)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Scan line across face -->
+  <rect x="131" y="102" width="138" height="2.5" fill="rgba(0,255,150,0.5)" rx="1" filter="url(#rgbglow)"/>
+  <!-- Dual IR camera dots (above screen) -->
+  <circle cx="180" cy="55" r="3.5" fill="#880000"/>
+  <circle cx="220" cy="55" r="3.5" fill="#880000"/>
+  <!-- Dot projector (structured light) -->
+  <circle cx="200" cy="55" r="4" fill="#2a3a4a" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <circle cx="200" cy="55" r="2" fill="#606060"/>
+  <!-- Status area below screen -->
+  <rect x="130" y="163" width="140" height="22" fill="#0a1520" rx="4"/>
+  <text x="200" y="178" text-anchor="middle" fill="rgba(0,255,136,0.9)" font-family="monospace" font-size="8" font-weight="700">ID VERIFIED ✓</text>
+  <!-- Temperature icon (bonus feature) -->
+  <rect x="133" y="190" width="60" height="16" fill="rgba(255,80,80,0.15)" rx="3" stroke="rgba(255,100,100,0.3)" stroke-width="1"/>
+  <text x="163" y="201" text-anchor="middle" fill="rgba(255,120,120,0.8)" font-family="monospace" font-size="7">36.5°C NORMAL</text>
+  <!-- Battery/connectivity icons -->
+  <rect x="200" y="190" width="65" height="16" fill="rgba(0,200,255,0.12)" rx="3" stroke="rgba(0,200,255,0.3)" stroke-width="1"/>
+  <text x="232" y="201" text-anchor="middle" fill="rgba(0,200,255,0.7)" font-family="monospace" font-size="7">TCP/IP ●</text>
+  <!-- Label -->
+  <text x="200" y="242" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">FACIAL RECOGNITION TERMINAL</text>
+</svg>

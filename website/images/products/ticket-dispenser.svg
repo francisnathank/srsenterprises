@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c05868"/>
+      <stop offset="100%" stop-color="#c89030"/>
+    </linearGradient>
+    <linearGradient id="kiosk" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a3a4a"/>
+      <stop offset="50%" stop-color="#3a4a5a"/>
+      <stop offset="100%" stop-color="#2a3a4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Ground -->
+  <rect x="0" y="210" width="400" height="40" fill="rgba(0,0,0,0.28)"/>
+  <line x1="0" y1="210" x2="400" y2="210" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+  <!-- Kiosk main body -->
+  <rect x="148" y="55" width="104" height="158" fill="url(#kiosk)" rx="8" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+  <!-- Kiosk top header -->
+  <rect x="148" y="55" width="104" height="24" fill="#1a2a3a" rx="8"/>
+  <rect x="148" y="68" width="104" height="11" fill="#1a2a3a"/>
+  <text x="200" y="71" text-anchor="middle" fill="rgba(255,200,0,0.9)" font-family="Arial" font-size="10" font-weight="700" letter-spacing="1">TICKET</text>
+  <!-- Kiosk screen -->
+  <rect x="160" y="85" width="80" height="55" fill="#0a1520" rx="4" stroke="rgba(0,180,255,0.5)" stroke-width="1.5"/>
+  <!-- Screen display content -->
+  <rect x="165" y="90" width="70" height="18" fill="rgba(0,100,255,0.3)" rx="2"/>
+  <text x="200" y="102" text-anchor="middle" fill="rgba(0,230,255,0.9)" font-family="Arial" font-size="9" font-weight="600">PARKING SYSTEM</text>
+  <rect x="165" y="115" width="30" height="10" fill="rgba(0,255,100,0.2)" rx="1"/>
+  <text x="180" y="123" text-anchor="middle" fill="rgba(0,255,100,0.7)" font-family="monospace" font-size="7">RATE:₹50</text>
+  <rect x="200" y="115" width="35" height="10" fill="rgba(255,200,0,0.2)" rx="1"/>
+  <text x="217" y="123" text-anchor="middle" fill="rgba(255,200,0,0.7)" font-family="monospace" font-size="7">AVAIL:24</text>
+  <!-- Card reader slot -->
+  <rect x="168" y="148" width="50" height="8" fill="#0a1520" rx="3" stroke="rgba(0,180,255,0.4)" stroke-width="1"/>
+  <text x="193" y="154" text-anchor="middle" fill="rgba(0,180,255,0.6)" font-family="Arial" font-size="6">CARD / TAP</text>
+  <!-- Ticket exit slot (narrow horizontal slot) -->
+  <rect x="163" y="162" width="74" height="6" fill="#050f1a" rx="2" stroke="rgba(255,200,0,0.5)" stroke-width="1"/>
+  <!-- Ticket sticking out -->
+  <rect x="182" y="163" width="36" height="22" fill="rgba(255,255,255,0.9)" rx="1"/>
+  <rect x="186" y="167" width="28" height="2" fill="rgba(0,0,0,0.2)" rx="1"/>
+  <rect x="186" y="171" width="20" height="2" fill="rgba(0,0,0,0.15)" rx="1"/>
+  <rect x="186" y="175" width="24" height="2" fill="rgba(0,0,0,0.1)" rx="1"/>
+  <!-- Printer/receipt area -->
+  <!-- Cash slot below -->
+  <rect x="165" y="192" width="70" height="8" fill="#0a1520" rx="2" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <rect x="171" y="194" width="12" height="4" fill="rgba(255,200,0,0.5)" rx="1"/>
+  <text x="203" y="199" text-anchor="middle" fill="rgba(255,255,255,0.35)" font-family="Arial" font-size="5" letter-spacing="0.5">CASH INSERT</text>
+  <!-- Base pedestal -->
+  <rect x="175" y="210" width="50" height="8" fill="#1a2a3a" rx="3"/>
+  <!-- Label -->
+  <text x="200" y="242" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">TICKET DISPENSER MACHINE</text>
+</svg>

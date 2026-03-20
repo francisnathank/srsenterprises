@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c0609a"/>
+      <stop offset="100%" stop-color="#c04050"/>
+    </linearGradient>
+    <linearGradient id="pcb" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a3a1a"/>
+      <stop offset="100%" stop-color="#0a2010"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- PCB board -->
+  <rect x="70" y="50" width="260" height="155" fill="url(#pcb)" rx="5" stroke="rgba(0,255,100,0.3)" stroke-width="2"/>
+  <!-- PCB board edge connectors (bottom row) -->
+  <rect x="80" y="195" width="240" height="10" fill="#0a2010" rx="2"/>
+  <!-- Gold edge connector pins (bottom) -->
+  <rect x="88" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="98" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="108" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="118" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="128" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="138" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="148" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="158" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="168" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="178" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="188" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="198" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="208" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="218" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="228" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="238" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="248" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="258" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="268" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <rect x="278" y="197" width="6" height="8" fill="rgba(255,200,0,0.7)" rx="1"/>
+  <!-- PCB traces (horizontal lines) -->
+  <line x1="78" y1="80" x2="190" y2="80" stroke="rgba(0,255,100,0.3)" stroke-width="1"/>
+  <line x1="220" y1="80" x2="322" y2="80" stroke="rgba(0,255,100,0.3)" stroke-width="1"/>
+  <line x1="78" y1="140" x2="325" y2="140" stroke="rgba(0,255,100,0.25)" stroke-width="1"/>
+  <!-- PCB traces (vertical) -->
+  <line x1="115" y1="58" x2="115" y2="185" stroke="rgba(0,255,100,0.2)" stroke-width="1"/>
+  <line x1="200" y1="58" x2="200" y2="185" stroke="rgba(0,255,100,0.2)" stroke-width="1"/>
+  <line x1="285" y1="58" x2="285" y2="140" stroke="rgba(0,255,100,0.2)" stroke-width="1"/>
+  <!-- Large IC chip (main controller) -->
+  <rect x="155" y="90" width="90" height="70" fill="#0a1505" stroke="rgba(0,255,100,0.5)" stroke-width="1.5" rx="4"/>
+  <!-- IC pins left -->
+  <rect x="146" y="97" width="10" height="4" fill="rgba(200,180,100,0.7)" rx="1"/>
+  <rect x="146" y="106" width="10" height="4" fill="rgba(200,180,100,0.7)" rx="1"/>
+  <rect x="146" y="115" width="10" height="4" fill="rgba(200,180,100,0.7)" rx="1"/>
+  <rect x="146" y="124" width="10" height="4" fill="rgba(200,180,100,0.7)" rx="1"/>
+  <rect x="146" y="133" width="10" height="4" fill="rgba(200,180,100,0.7)" rx="1"/>
+  <rect x="146" y="142" width="10" height="4" fill="rgba(200,180,100,0.7)" rx-1="1"/>
+  <!-- IC pins right -->
+  <rect x="244" y="97" width="10" height="4" fill="rgba(200,180,100,0.7)" rx="1"/>
+  <rect x="244" y="106" width="10" height="4" fill="rgba(200,180,100,0.7)" rx="1"/>
+  <rect x="244" y="115" width="10" height="4" fill="rgba(200,180,100,0.7)" rx="1"/>
+  <rect x="244" y="124" width="10" height="4" fill="rgba(200,180,100,0.7)" rx="1"/>
+  <rect x="244" y="133" width="10" height="4" fill="rgba(200,180,100,0.7)" rx="1"/>
+  <rect x="244" y="142" width="10" height="4" fill="rgba(200,180,100,0.7)" rx="1"/>
+  <!-- IC chip marking -->
+  <circle cx="162" cy="97" r="3" fill="rgba(255,255,255,0.1)"/>
+  <text x="200" y="120" text-anchor="middle" fill="rgba(0,255,100,0.45)" font-family="monospace" font-size="8">SRS CTRL</text>
+  <text x="200" y="132" text-anchor="middle" fill="rgba(0,255,100,0.35)" font-family="monospace" font-size="7">v2.4.1</text>
+  <!-- Capacitors (small cylinders) -->
+  <rect x="84" y="65" width="10" height="18" fill="#4466aa" rx="3" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <rect x="84" y="63" width="10" height="4" fill="#334466" rx="1"/>
+  <rect x="100" y="65" width="10" height="18" fill="#4466aa" rx="3" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <rect x="100" y="63" width="10" height="4" fill="#334466" rx="1"/>
+  <rect x="116" y="65" width="10" height="14" fill="#6644aa" rx="3" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+  <rect x="116" y="63" width="10" height="4" fill="#4422aa" rx="1"/>
+  <!-- Resistors -->
+  <rect x="84" y="100" width="20" height="7" fill="#aa7733" rx="2" stroke="rgba(255,255,255,0.2)" stroke-width="0.5"/>
+  <rect x="88" y="100" width="3" height="7" fill="#cc2200" rx="0"/>
+  <rect x="93" y="100" width="3" height="7" fill="#ccaa00" rx="0"/>
+  <rect x="98" y="100" width="3" height="7" fill="#cc2200" rx="0"/>
+  <!-- Relay module right side -->
+  <rect x="295" y="65" width="40" height="28" fill="#1a2a1a" rx="3" stroke="rgba(0,255,100,0.35)" stroke-width="1"/>
+  <rect x="300" y="70" width="30" height="16" fill="#0a1a0a" rx="2"/>
+  <text x="315" y="81" text-anchor="middle" fill="rgba(0,255,100,0.6)" font-family="monospace" font-size="7">RELAY</text>
+  <!-- Green LED indicator -->
+  <circle cx="290" cy="100" r="4" fill="#00ff88"/>
+  <circle cx="304" cy="100" r="4" fill="rgba(255,255,255,0.15)"/>
+  <!-- Connector blocks (top) -->
+  <rect x="130" y="55" width="50" height="10" fill="#334433" rx="2" stroke="rgba(0,255,100,0.3)" stroke-width="1"/>
+  <rect x="132" y="57" width="8" height="6" fill="#1a2a1a" rx="1"/>
+  <rect x="143" y="57" width="8" height="6" fill="#1a2a1a" rx="1"/>
+  <rect x="154" y="57" width="8" height="6" fill="#1a2a1a" rx="1"/>
+  <rect x="165" y="57" width="8" height="6" fill="#1a2a1a" rx="1"/>
+  <!-- Label -->
+  <text x="200" y="242" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">ELECTRONIC CONTROL BOARD</text>
+</svg>

@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2a88cc"/>
+      <stop offset="100%" stop-color="#00a0b8"/>
+    </linearGradient>
+    <linearGradient id="metalToothL" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#445566"/>
+      <stop offset="50%" stop-color="#8899aa"/>
+      <stop offset="100%" stop-color="#445566"/>
+    </linearGradient>
+    <linearGradient id="metalToothS" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#556677"/>
+      <stop offset="50%" stop-color="#99aabb"/>
+      <stop offset="100%" stop-color="#556677"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Large gear (left/center) -->
+  <!-- Gear teeth (using clip of circle with teeth polygon) -->
+  <!-- We'll draw a hexagonal approximation of gear with teeth -->
+  <g transform="translate(150, 125)">
+    <!-- Gear body circle -->
+    <circle r="58" fill="#2a3a4a" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+    <!-- Gear teeth (12 teeth) -->
+    <rect x="-8" y="-68" width="16" height="16" fill="url(#metalToothL)" rx="2"/>
+    <rect x="-8" y="52" width="16" height="16" fill="url(#metalToothL)" rx="2"/>
+    <rect x="52" y="-8" width="16" height="16" fill="url(#metalToothL)" rx="2"/>
+    <rect x="-68" y="-8" width="16" height="16" fill="url(#metalToothL)" rx="2"/>
+    <rect x="34" y="-58" width="16" height="16" fill="url(#metalToothL)" rx="2" transform="rotate(30)"/>
+    <rect x="34" y="-58" width="16" height="16" fill="url(#metalToothL)" rx="2" transform="rotate(60)"/>
+    <rect x="34" y="-58" width="16" height="16" fill="url(#metalToothL)" rx="2" transform="rotate(90)"/>
+    <rect x="34" y="-58" width="16" height="16" fill="url(#metalToothL)" rx="2" transform="rotate(120)"/>
+    <rect x="34" y="-58" width="16" height="16" fill="url(#metalToothL)" rx="2" transform="rotate(150)"/>
+    <rect x="34" y="-58" width="16" height="16" fill="url(#metalToothL)" rx="2" transform="rotate(210)"/>
+    <rect x="34" y="-58" width="16" height="16" fill="url(#metalToothL)" rx="2" transform="rotate(240)"/>
+    <rect x="34" y="-58" width="16" height="16" fill="url(#metalToothL)" rx="2" transform="rotate(270)"/>
+    <!-- Inner gear detail -->
+    <circle r="42" fill="#334455" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+    <!-- Spoke lines -->
+    <line x1="0" y1="-38" x2="0" y2="38" stroke="rgba(255,255,255,0.12)" stroke-width="3"/>
+    <line x1="-38" y1="0" x2="38" y2="0" stroke="rgba(255,255,255,0.12)" stroke-width="3"/>
+    <line x1="-27" y1="-27" x2="27" y2="27" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+    <line x1="27" y1="-27" x2="-27" y2="27" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+    <!-- Center hub -->
+    <circle r="14" fill="#1e2e3e" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+    <circle r="7" fill="#0a1a2a" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+    <!-- Keyway -->
+    <rect x="-3" y="-12" width="6" height="6" fill="#0a1a2a"/>
+    <!-- Shine highlight on gear face -->
+    <ellipse cx="-15" cy="-20" rx="12" ry="8" fill="rgba(255,255,255,0.06)" transform="rotate(-30,-15,-20)"/>
+  </g>
+  <!-- Small gear (right, meshing with large) -->
+  <g transform="translate(270, 120)">
+    <circle r="36" fill="#2a3a4a" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+    <!-- Small gear teeth (8 teeth) -->
+    <rect x="-7" y="-44" width="14" height="12" fill="url(#metalToothS)" rx="2"/>
+    <rect x="-7" y="32" width="14" height="12" fill="url(#metalToothS)" rx="2"/>
+    <rect x="32" y="-7" width="12" height="14" fill="url(#metalToothS)" rx="2"/>
+    <rect x="-44" y="-7" width="12" height="14" fill="url(#metalToothS)" rx="2"/>
+    <rect x="22" y="-38" width="12" height="12" fill="url(#metalToothS)" rx="2" transform="rotate(45)"/>
+    <rect x="22" y="-38" width="12" height="12" fill="url(#metalToothS)" rx="2" transform="rotate(135)"/>
+    <rect x="22" y="-38" width="12" height="12" fill="url(#metalToothS)" rx="2" transform="rotate(225)"/>
+    <rect x="22" y="-38" width="12" height="12" fill="url(#metalToothS)" rx="2" transform="rotate(315)"/>
+    <!-- Inner -->
+    <circle r="24" fill="#334455" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+    <!-- Spokes -->
+    <line x1="0" y1="-20" x2="0" y2="20" stroke="rgba(255,255,255,0.12)" stroke-width="2.5"/>
+    <line x1="-20" y1="0" x2="20" y2="0" stroke="rgba(255,255,255,0.12)" stroke-width="2.5"/>
+    <line x1="-14" y1="-14" x2="14" y2="14" stroke="rgba(255,255,255,0.1)" stroke-width="2"/>
+    <!-- Center hub -->
+    <circle r="9" fill="#1e2e3e" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+    <circle r="4.5" fill="#0a1a2a" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+    <!-- Keyway small -->
+    <rect x="-2" y="-8" width="4" height="4" fill="#0a1a2a"/>
+  </g>
+  <!-- Bearing illustration bottom left -->
+  <g transform="translate(80, 185)">
+    <circle r="28" fill="#2a3a4a" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+    <circle r="20" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="5"/>
+    <!-- Bearing balls -->
+    <circle cx="0" cy="-22" r="5" fill="#667788" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    <circle cx="22" cy="0" r="5" fill="#667788" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    <circle cx="0" cy="22" r="5" fill="#667788" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    <circle cx="-22" cy="0" r="5" fill="#667788" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    <circle cx="16" cy="-16" r="5" fill="#667788" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    <circle cx="16" cy="16" r="5" fill="#667788" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    <circle cx="-16" cy="-16" r="5" fill="#667788" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    <circle cx="-16" cy="16" r="5" fill="#667788" stroke="rgba(255,255,255,0.3)" stroke-width="1"/>
+    <!-- Inner race -->
+    <circle r="13" fill="#1e2e3e" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+    <circle r="7" fill="#0a1a2a"/>
+  </g>
+  <!-- Label -->
+  <text x="200" y="242" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">GEARS, BEARINGS &amp; HARDWARE</text>
+</svg>
