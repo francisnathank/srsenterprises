@@ -232,6 +232,24 @@ document.addEventListener('DOMContentLoaded', function() {
 
         applySpareFilter(initialCategory, false);
     }
+
+    // Build spare request links with the selected product name.
+    const spareRequestLinks = document.querySelectorAll('.spare-product-card .btn-primary');
+    spareRequestLinks.forEach(link => {
+        const productCard = link.closest('.spare-product-card');
+        const productHeading = productCard ? productCard.querySelector('h3') : null;
+        const productName = productHeading ? productHeading.textContent.trim() : '';
+
+        link.textContent = 'Request Spares or Service';
+
+        if (productName) {
+            const requestParams = new URLSearchParams({
+                inquiry: 'spare-parts',
+                request: productName
+            });
+            link.setAttribute('href', 'contact.html?' + requestParams.toString());
+        }
+    });
 });
 
 // Create scroll to top button
@@ -314,14 +332,80 @@ document.addEventListener('DOMContentLoaded', function() {
 // Auto-fill product name in contact form if coming from product inquiry
 window.addEventListener('load', function() {
     const urlParams = new URLSearchParams(window.location.search);
+    const inquiryParam = urlParams.get('inquiry');
+    const request = urlParams.get('request');
     const product = urlParams.get('product');
     const inquirySelect = document.getElementById('inquiry');
     const subjectInput = document.getElementById('subject');
+    const requestItemInput = document.getElementById('requestItem');
+
+    const getSubjectForInquiry = (inquiryType) => {
+        const selectedItem = requestItemInput ? requestItemInput.value.trim() : '';
+        let inquiryLabel = '';
+
+        switch (inquiryType) {
+            case 'spare-parts':
+                inquiryLabel = 'Request Spares';
+                break;
+            case 'product':
+                inquiryLabel = 'Product Information Request';
+                break;
+            case 'service':
+                inquiryLabel = 'Service Request';
+                break;
+            case 'quote':
+                inquiryLabel = 'Request for Quote';
+                break;
+            case 'support':
+                inquiryLabel = 'Technical Support Request';
+                break;
+            case 'general':
+                inquiryLabel = 'General Inquiry';
+                break;
+            default:
+                inquiryLabel = '';
+        }
+
+        if (!inquiryLabel) {
+            return '';
+        }
+
+        return selectedItem ? inquiryLabel + ': ' + selectedItem : inquiryLabel;
+    };
+
+    const syncSubjectWithInquiry = () => {
+        if (!subjectInput || !inquirySelect) {
+            return;
+        }
+        subjectInput.value = getSubjectForInquiry(inquirySelect.value);
+    };
+
+    if (request && requestItemInput) {
+        requestItemInput.value = request;
+    }
+
+    if (inquiryParam === 'spare-parts') {
+        if (inquirySelect) {
+            inquirySelect.value = 'spare-parts';
+        }
+        syncSubjectWithInquiry();
+    }
     
     if (product && subjectInput) {
-        subjectInput.value = 'Inquiry about: ' + product;
+        if (requestItemInput && !requestItemInput.value) {
+            requestItemInput.value = product;
+        }
         if (inquirySelect) {
             inquirySelect.value = 'product';
+        }
+        syncSubjectWithInquiry();
+    }
+
+    if (inquirySelect && subjectInput) {
+        inquirySelect.addEventListener('change', syncSubjectWithInquiry);
+
+        if (!subjectInput.value.trim()) {
+            syncSubjectWithInquiry();
         }
     }
 });

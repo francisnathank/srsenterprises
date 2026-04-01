@@ -21,8 +21,8 @@
                 <li><a href="index.html">Home</a></li>
                 
                 <li><a href="spare-parts.html">Spares and Service</a></li>
-                <li><a href="about.html">About</a></li>
                 <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="about.html">About</a></li>
             </ul>
             <div class="mobile-menu">
                 <span></span>
@@ -94,6 +94,11 @@
                 <p class="cp-form-sub">Fill in the form below and we'll get back to you shortly.</p>
 
                 <form id="contactForm" onsubmit="sendEmail(event)" class="cp-form">
+                    <input type="hidden" id="formStartedAt" name="formStartedAt" value="">
+                    <div style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
+                        <label for="websiteField">Website</label>
+                        <input type="text" id="websiteField" name="websiteField" tabindex="-1" autocomplete="off" placeholder="Leave this blank">
+                    </div>
                     <div class="cp-row">
                         <div class="cp-field">
                             <label for="name">Full Name <span>*</span></label>
@@ -124,13 +129,17 @@
                             <select id="inquiry" name="inquiry" required>
                                 <option value="">Select an option</option>
                                 <option value="product">Product Information</option>
-                                <option value="spare-parts">Spare Parts Request</option>
+                                <option value="spare-parts">Request Spares</option>
                                 <option value="service">Service Request</option>
                                 <option value="quote">Request a Quote</option>
                                 <option value="support">Technical Support</option>
                                 <option value="general">General Inquiry</option>
                             </select>
                         </div>
+                    </div>
+                    <div class="cp-field cp-full">
+                        <label for="requestItem">Requested Item</label>
+                        <input type="text" id="requestItem" name="requestItem" placeholder="Auto-filled from selected request" readonly>
                     </div>
                     <div class="cp-field cp-full">
                         <label for="message">Message <span>*</span></label>
@@ -140,45 +149,84 @@
                 </form>
 
                 <script>
-                    function sendEmail(e) {
+                    async function sendEmail(e) {
                         e.preventDefault();
+
+                        var form = document.getElementById('contactForm');
+                        var submitBtn = form.querySelector('.cp-submit');
+                        var originalBtnText = submitBtn.textContent;
+
                         var name = document.getElementById('name').value;
                         var email = document.getElementById('email').value;
                         var phone = document.getElementById('phone').value;
                         var company = document.getElementById('company').value;
                         var subject = document.getElementById('subject').value;
                         var inquiry = document.getElementById('inquiry').value;
+                        var requestItem = document.getElementById('requestItem').value;
                         var message = document.getElementById('message').value;
+                        var websiteField = document.getElementById('websiteField').value;
+                        var formStartedAt = document.getElementById('formStartedAt').value;
+                        var subjectText = 'SRS Enterprises - ' + subject;
+
                         var body = 'Name: ' + name + '\n' +
                                    'Email: ' + email + '\n' +
                                    'Phone: ' + phone + '\n' +
                                    'Company: ' + company + '\n' +
-                                   'Inquiry Type: ' + inquiry + '\n\n' +
+                                   'Inquiry Type: ' + inquiry + '\n' +
+                                   'Requested Item: ' + (requestItem || 'N/A') + '\n\n' +
                                    'Message:\n' + message;
-                        var recipients = 'sugumaryogi77@gmail.com,srsenterprisesservice.20@gmail.com';
-                        var subjectText = 'SRS Enterprises - ' + subject;
-                        var mailtoLink = 'mailto:' + recipients +
-                            '?subject=' + encodeURIComponent(subjectText) +
-                            '&body=' + encodeURIComponent(body);
 
-                        // Try native mail app first.
-                        window.location.href = mailtoLink;
+                        try {
+                            submitBtn.disabled = true;
+                            submitBtn.textContent = 'Sending...';
 
-                        // Fallback to Gmail compose if no mail client opens.
-                        setTimeout(function() {
-                            if (!document.hidden) {
-                                var gmailLink = 'https://mail.google.com/mail/?view=cm&fs=1' +
-                                    '&to=' + encodeURIComponent(recipients) +
-                                    '&su=' + encodeURIComponent(subjectText) +
-                                    '&body=' + encodeURIComponent(body);
-                                var opened = window.open(gmailLink, '_blank');
-                                if (!opened) {
-                                    window.location.href = gmailLink;
-                                }
-                                alert('No default mail app was detected. Gmail compose has been opened as a fallback.');
+                            var response = await fetch('send-mail.php', {
+                                method: 'POST',
+                                headers: {
+                                    'Content-Type': 'application/json',
+                                    'Accept': 'application/json'
+                                },
+                                body: JSON.stringify({
+                                    name: name,
+                                    email: email,
+                                    phone: phone,
+                                    company: company,
+                                    inquiry: inquiry,
+                                    requestItem: requestItem || 'N/A',
+                                    message: body,
+                                    subject: subjectText,
+                                    websiteField: websiteField,
+                                    formStartedAt: formStartedAt
+                                })
+                            });
+
+                            var result = await response.json();
+
+                            if (!response.ok) {
+                                var failureMessage = (result && result.message) ? result.message : 'Failed to submit form';
+                                throw new Error(failureMessage);
                             }
-                        }, 900);
+
+                            if (result && (result.success === true || result.success === 'true')) {
+                                alert('Message sent successfully. We will contact you shortly.');
+                                form.reset();
+                            } else {
+                                throw new Error((result && result.message) ? result.message : 'Submission was not accepted');
+                            }
+                        } catch (error) {
+                            alert((error && error.message) ? error.message : 'Unable to send message right now. Please try again in a few minutes.');
+                        } finally {
+                            submitBtn.disabled = false;
+                            submitBtn.textContent = originalBtnText;
+                        }
                     }
+
+                    document.addEventListener('DOMContentLoaded', function() {
+                        var startedField = document.getElementById('formStartedAt');
+                        if (startedField) {
+                            startedField.value = String(Date.now());
+                        }
+                    });
                 </script>
             </div>
         </div>

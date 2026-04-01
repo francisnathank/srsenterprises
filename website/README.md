@@ -208,6 +208,36 @@ Spare parts are organized by category:
 5. **Customize Service Plans**: Edit pricing and features in `services.html`
 6. **Add More Products**: Follow the same structure and add new product cards
 
+## Automatic Contact Email (Simple PHP Mail)
+
+The contact form posts to [send-mail.php](send-mail.php), and the server sends emails in the background using PHP mail function.
+
+### 1. Host with PHP enabled
+
+Use any hosting that supports PHP and has mail sending enabled.
+
+### 2. Optional environment values
+
+Set these in hosting if needed:
+
+```env
+MAIL_TO=srsenterprisesservice.20@gmail.com
+MAIL_FROM=no-reply@srsenterprises.com
+MAIL_FROM_NAME=SRS Enterprises Website
+MAIL_RATE_LIMIT_ATTEMPTS=5
+MAIL_RATE_LIMIT_WINDOW=600
+```
+
+### 3. Test form submission
+
+Submit from [contact.html](contact.html) and verify you receive emails at `MAIL_TO`.
+
+### Anti-spam protection included
+
+- Hidden honeypot field (bots that fill all fields are ignored)
+- Minimum form fill time check
+- IP rate limiting using temporary server storage
+
 ## 📊 Website Statistics
 
 - **Total Products**: 18

@@ -97,21 +97,81 @@ nav {
     line-height: 1;
 }
 
+@keyframes brandShimmer {
+    0% {
+        background-position: 0% 50%;
+    }
+    100% {
+        background-position: 200% 50%;
+    }
+}
+
+@keyframes logoFloat {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-2px);
+    }
+}
+
+@keyframes panelSlideLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes panelSlideRight {
+    from {
+        opacity: 0;
+        transform: translateX(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes buttonSweep {
+    0% {
+        transform: translateX(-120%);
+    }
+    100% {
+        transform: translateX(220%);
+    }
+}
+
+.logo {
+    animation: logoFloat 5s ease-in-out infinite;
+}
+
 .brand-name,
 .brand-sub {
     font-size: 3.1rem;
-    font-weight: 700;
-    letter-spacing: 0.4px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
     font-family: 'Inter', sans-serif;
-    color: #ffffff;
-    text-shadow: none;
+    color: transparent;
+    background-image: linear-gradient(110deg, #ffffff 0%, #f7f7f7 22%, #ffffff 39%, #ececec 52%, #ffffff 67%, #fafafa 100%);
+    background-size: 220% 100%;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 18px rgba(255, 255, 255, 0.4), 0 0 34px rgba(255, 255, 255, 0.2);
+    animation: brandShimmer 4.5s linear infinite;
 }
 
 .brand-sub {
     text-transform: none;
     margin-top: 0;
-    color: #dbe7ff;
-    font-weight: 600;
+    font-weight: 700;
+    background-image: linear-gradient(110deg, #f0f0f0 0%, #ffffff 26%, #e6e6e6 45%, #ffffff 63%, #f2f2f2 100%);
 }
 
 nav ul {
@@ -719,11 +779,29 @@ section h2::after {
 .product-action .btn-primary {
     background: var(--primary-color);
     color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+.product-action .btn-primary::after {
+    content: '';
+    position: absolute;
+    top: -20%;
+    left: -35%;
+    width: 28%;
+    height: 140%;
+    background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.4) 50%, transparent 100%);
+    transform: translateX(-120%);
+    pointer-events: none;
 }
 
 .product-action .btn-primary:hover {
     background: var(--gold);
     color: #07122e;
+}
+
+.product-action .btn-primary:hover::after {
+    animation: buttonSweep 0.8s ease-out;
 }
 
 .product-action .btn-secondary-outline {
@@ -1201,6 +1279,7 @@ section h2::after {
     background: linear-gradient(160deg, #07122e 0%, #1e3a8a 55%, #1a0e40 100%);
     position: relative;
     overflow: hidden;
+    animation: panelSlideLeft 0.7s ease-out both;
 }
 
 .cp-left::before {
@@ -1331,6 +1410,7 @@ section h2::after {
     align-items: flex-start;
     justify-content: stretch;
     padding: 2.5rem 3rem;
+    animation: panelSlideRight 0.7s ease-out both;
 }
 
 .cp-form-wrap {
@@ -1428,12 +1508,45 @@ section h2::after {
     cursor: pointer;
     transition: all 0.3s ease;
     margin-top: 0.5rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.cp-submit::after {
+    content: '';
+    position: absolute;
+    top: -20%;
+    left: -32%;
+    width: 24%;
+    height: 140%;
+    background: linear-gradient(120deg, transparent 0%, rgba(255,255,255,0.45) 50%, transparent 100%);
+    transform: translateX(-120%);
+    pointer-events: none;
 }
 
 .cp-submit:hover {
     background: linear-gradient(135deg, #1e40af 0%, #2563eb 100%);
     box-shadow: 0 6px 20px rgba(30,58,138,0.35);
     transform: translateY(-1px);
+}
+
+.cp-submit:hover::after {
+    animation: buttonSweep 0.8s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .logo,
+    .brand-name,
+    .brand-sub,
+    .cp-left,
+    .cp-right {
+        animation: none;
+    }
+
+    .product-action .btn-primary:hover::after,
+    .cp-submit:hover::after {
+        animation: none;
+    }
 }
 
 /* Footer */
