@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#228855"/>
+      <stop offset="100%" stop-color="#1a7a6a"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2a3a4a"/>
+      <stop offset="100%" stop-color="#1a2a3a"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Wall behind panel -->
+  <rect x="130" y="40" width="140" height="195" fill="rgba(255,255,255,0.08)" rx="4"/>
+  <!-- RFID panel main body -->
+  <rect x="148" y="55" width="104" height="168" fill="url(#panel)" rx="8" stroke="rgba(0,180,255,0.4)" stroke-width="2"/>
+  <!-- Panel top status bar -->
+  <rect x="148" y="55" width="104" height="22" fill="#0a1a2a" rx="8"/>
+  <rect x="148" y="66" width="104" height="11" fill="#0a1a2a"/>
+  <!-- Status lights (top panel) -->
+  <circle cx="162" cy="66" r="5" fill="#00ff88" filter="url(#glow)"/>
+  <circle cx="176" cy="66" r="5" fill="rgba(255,255,255,0.15)"/>
+  <circle cx="190" cy="66" r="5" fill="rgba(255,255,255,0.15)"/>
+  <!-- RFID/Card wave illustration (center of panel) -->
+  <!-- Card silhouette -->
+  <rect x="165" y="85" width="70" height="48" fill="rgba(255,255,255,0.12)" stroke="rgba(0,200,255,0.6)" stroke-width="1.5" rx="5"/>
+  <rect x="170" y="90" width="28" height="16" fill="rgba(255,200,0,0.3)" stroke="rgba(255,200,0,0.5)" stroke-width="1" rx="2"/>
+  <line x1="170" y1="115" x2="228" y2="115" stroke="rgba(255,255,255,0.2)" stroke-width="1.5"/>
+  <line x1="170" y1="122" x2="210" y2="122" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+  <!-- Wireless signal waves emanating from card area -->
+  <path d="M210 95 Q222 80 234 95" fill="none" stroke="rgba(0,200,255,0.7)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M213 92 Q228 72 243 92" fill="none" stroke="rgba(0,200,255,0.5)" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="M216 89 Q234 64 252 89" fill="none" stroke="rgba(0,200,255,0.3)" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Keypad area (lower section) -->
+  <!-- 3x4 keypad grid -->
+  <rect x="163" y="148" width="74" height="58" fill="rgba(0,0,0,0.3)" rx="4"/>
+  <!-- Row 1: 1 2 3 -->
+  <rect x="167" y="152" width="18" height="12" fill="rgba(255,255,255,0.15)" rx="2"/>
+  <rect x="189" y="152" width="18" height="12" fill="rgba(255,255,255,0.15)" rx="2"/>
+  <rect x="211" y="152" width="18" height="12" fill="rgba(255,255,255,0.15)" rx="2"/>
+  <!-- Row 2: 4 5 6 -->
+  <rect x="167" y="167" width="18" height="12" fill="rgba(255,255,255,0.15)" rx="2"/>
+  <rect x="189" y="167" width="18" height="12" fill="rgba(255,255,255,0.15)" rx="2"/>
+  <rect x="211" y="167" width="18" height="12" fill="rgba(255,255,255,0.15)" rx="2"/>
+  <!-- Row 3: 7 8 9 -->
+  <rect x="167" y="182" width="18" height="12" fill="rgba(255,255,255,0.15)" rx="2"/>
+  <rect x="189" y="182" width="18" height="12" fill="rgba(255,255,255,0.15)" rx="2"/>
+  <rect x="211" y="182" width="18" height="12" fill="rgba(255,255,255,0.15)" rx="2"/>
+  <!-- Row 4: * 0 # -->
+  <rect x="167" y="197" width="18" height="5" fill="rgba(255,100,100,0.3)" rx="1"/>
+  <rect x="189" y="197" width="18" height="5" fill="rgba(255,255,255,0.12)" rx="1"/>
+  <rect x="211" y="197" width="18" height="5" fill="rgba(0,255,100,0.25)" rx="1"/>
+  <!-- Key numbers (tiny) -->
+  <text x="176" y="160" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="monospace" font-size="7">1</text>
+  <text x="198" y="160" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="monospace" font-size="7">2</text>
+  <text x="220" y="160" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="monospace" font-size="7">3</text>
+  <!-- Panel mounting bracket -->
+  <rect x="145" y="85" width="8" height="90" fill="rgba(255,255,255,0.1)" rx="2"/>
+  <rect x="247" y="85" width="8" height="90" fill="rgba(255,255,255,0.1)" rx="2"/>
+  <!-- Label -->
+  <text x="200" y="242" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">RFID ACCESS CONTROL PANEL</text>
+</svg>

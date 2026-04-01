@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c05868"/>
+      <stop offset="100%" stop-color="#c89030"/>
+    </linearGradient>
+    <linearGradient id="housing" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2a3a4a"/>
+      <stop offset="50%" stop-color="#445566"/>
+      <stop offset="100%" stop-color="#2a3a4a"/>
+    </linearGradient>
+    <linearGradient id="arm" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#aa0000"/>
+      <stop offset="20%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#aa0000"/>
+      <stop offset="60%" stop-color="#ffffff"/>
+      <stop offset="80%" stop-color="#aa0000"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <filter id="dropshadow">
+      <feDropShadow dx="3" dy="4" stdDeviation="5" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+  <rect width="400" height="250" fill="url(#bg)"/>
+  <!-- Ground -->
+  <rect x="0" y="210" width="400" height="40" fill="rgba(0,0,0,0.3)"/>
+  <line x1="0" y1="210" x2="400" y2="210" stroke="rgba(255,255,255,0.25)" stroke-width="1.5"/>
+  <!-- Road markings -->
+  <line x1="0" y1="225" x2="165" y2="225" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-dasharray="15,10"/>
+  <line x1="230" y1="225" x2="400" y2="225" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-dasharray="15,10"/>
+  <!-- Barrier housing/cabinet -->
+  <rect x="100" y="120" width="82" height="92" fill="url(#housing)" rx="6" filter="url(#dropshadow)"/>
+  <!-- Housing front panel -->
+  <rect x="107" y="128" width="68" height="50" fill="rgba(0,0,0,0.35)" stroke="rgba(255,255,255,0.15)" stroke-width="1" rx="3"/>
+  <!-- Display on housing -->
+  <rect x="112" y="133" width="58" height="22" fill="#0a1520" rx="2" stroke="rgba(0,180,255,0.4)" stroke-width="1"/>
+  <text x="141" y="144" text-anchor="middle" fill="rgba(0,200,255,0.8)" font-family="monospace" font-size="8">BARRIER</text>
+  <text x="141" y="152" text-anchor="middle" fill="rgba(0,255,150,0.7)" font-family="monospace" font-size="7">OPEN</text>
+  <!-- Control buttons on housing -->
+  <circle cx="120" cy="166" r="6" fill="#22ee88" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+  <circle cx="141" cy="166" r="6" fill="#ff4455" stroke="rgba(255,255,255,0.4)" stroke-width="1.5"/>
+  <!-- Housing top flange (pivot point) -->
+  <rect x="95" y="115" width="92" height="10" fill="#1e2e3e" rx="3"/>
+  <!-- Pivot axis circle -->
+  <circle cx="120" cy="120" r="9" fill="#1e2e3e" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+  <circle cx="120" cy="120" r="5" fill="#334455"/>
+  <circle cx="120" cy="120" r="2" fill="rgba(255,255,255,0.3)"/>
+  <!-- WARNING STRIPE BARRIER ARM (horizontal, raised ~30 degrees) -->
+  <!-- Arm base connection -->
+  <rect x="126" y="96" width="18" height="5" fill="#cc0000" rx="2" transform="rotate(-20, 135, 100)"/>
+  <!-- Main arm (long, extending right) -->
+  <g transform="rotate(-15, 128, 118)">
+    <!-- Arm segments alternating red/white -->
+    <rect x="128" y="115" width="214" height="12" fill="url(#arm)" rx="4"/>
+    <!-- Arm highlight shine -->
+    <rect x="130" y="116" width="210" height="3" fill="rgba(255,255,255,0.3)" rx="2"/>
+    <!-- Arm tip (weighted) -->
+    <rect x="340" y="112" width="16" height="18" fill="#cc0000" rx="3"/>
+    <rect x="342" y="114" width="12" height="6" fill="rgba(255,255,255,0.3)" rx="1"/>
+    <!-- Reflective safety band -->
+    <rect x="336" y="112" width="4" height="18" fill="rgba(255,255,0,0.7)" rx="1"/>
+    <!-- LED strip on arm -->
+    <rect x="130" y="125" width="210" height="2" fill="rgba(255,100,0,0.5)" rx="1"/>
+  </g>
+  <!-- Ground shadow of arm -->
+  <ellipse cx="260" cy="210" rx="120" ry="5" fill="rgba(0,0,0,0.25)"/>
+  <!-- Counter-balance weight left side of pivot -->
+  <rect x="82" y="117" width="22" height="8" fill="#334455" rx="3"/>
+  <!-- Sensor loop detector in road -->
+  <ellipse cx="290" cy="210" rx="40" ry="5" fill="none" stroke="rgba(255,255,0,0.4)" stroke-width="2" stroke-dasharray="5,3"/>
+  <!-- Label -->
+  <text x="200" y="242" text-anchor="middle" fill="rgba(255,255,255,0.88)" font-family="Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">AUTOMATIC PARKING BARRIER</text>
+</svg>
