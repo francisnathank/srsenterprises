@@ -127,7 +127,7 @@ if (!filter_var($email, FILTER_VALIDATE_EMAIL)) {
     exit;
 }
 
-$to = getEnvValue('MAIL_TO', 'srsenterprisesservice.20@gmail.com, francisnathanofficial@gmail.com');
+$to = getEnvValue('MAIL_TO', 'srsenterprisesservice.20@gmail.com');
 
 $safeSubject = preg_replace('/[\r\n]+/', ' ', $subject);
 $safeName = htmlspecialchars($name, ENT_QUOTES, 'UTF-8');

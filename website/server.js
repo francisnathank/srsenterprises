@@ -9,7 +9,7 @@ const PORT = 8000;
 // Get Gmail credentials from environment variables
 const GMAIL_USER = process.env.GMAIL_USER || '';
 const GMAIL_PASSWORD = process.env.GMAIL_PASSWORD || '';
-const MAIL_TO = process.env.MAIL_TO || 'srsenterprisesservice.20@gmail.com, francisnathanofficial@gmail.com';
+const MAIL_TO = process.env.MAIL_TO || 'srsenterprisesservice.20@gmail.com';
 
 // Create email transporter
 let transporter = null;
